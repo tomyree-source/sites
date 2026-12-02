@@ -54,12 +54,13 @@ table.cmp th,table.cmp td{border:1px solid #ddd2b8;padding:7px 9px;text-align:le
 table.cmp th{background:#f7f1de}
 .faq dt{font-weight:bold;margin:1em 0 .2em}
 .faq dd{margin:0 0 .6em}
-.cards{display:flex;flex-wrap:wrap;gap:14px;margin:1em 0}
-.card{width:160px;border:1px solid #e5ddc8;border-radius:12px;padding:12px;background:#fffdf6}
-.card img{width:100%;height:auto;border:1px solid #eee;border-radius:6px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:1em 0}
+@media(min-width:640px){.cards{grid-template-columns:repeat(4,1fr);gap:14px}}
+.card{display:flex;flex-direction:column;box-sizing:border-box;border:1px solid #e5ddc8;border-radius:12px;padding:10px;background:#fffdf6;box-shadow:0 1px 4px rgba(90,70,20,.10)}
+.card img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;border:1px solid #eee;border-radius:6px;box-sizing:border-box}
 .card .name{margin:8px 0 4px;font-size:13px;font-weight:bold;line-height:1.5}
-.card .note{margin:0 0 6px;font-size:12px;color:#555;line-height:1.6}
-.card .buy{margin:0;font-size:12px}
+.card .note{margin:0 0 8px;font-size:12px;color:#555;line-height:1.65}
+.card .buy{margin:auto 0 0;font-size:12px}
 .stamps{border:1px solid #d8e6c8;border-radius:12px;background:#f7fbf2;padding:14px 18px;margin:1.8em 0}
 .stamps h2{border:none;padding:0;margin:.2em 0 .5em}
 .inrec{margin:1.4em 0}
@@ -108,7 +109,7 @@ table.cmp th{background:#f7f1de}
 <p class="first-tag">まずこれ</p>
 <a data-aff-name="フィリックス パウチ" data-aff-cat="食事" href="https://hb.afl.rakuten.co.jp/ichiba/5984f8d2.9c7dc2b0.5984f8d3.560194b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnyanzaq%2F405000%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored"><img src="https://tshop.r10s.jp/nyanzaq/cabinet/000/405000.jpg?_ex=200x200&s=0&r=1" alt="フィリックス パウチ 成猫用バラエティ 50g×12袋" loading="lazy"></a>
 <p class="name">フィリックス パウチ 成猫用バラエティ 50g×12袋</p>
-<p class="note">やわらかグリルの基本セットです。販売ページで成猫用・15歳から・18歳から・子ねこ用・ダブルのおいしさなど種類を選べます。</p>
+<p class="note">やわらかグリルの基本セットです。いろいろな味を試せるバラエティなので、その子の好みを探したいときに。販売ページで成猫用・15歳から・子ねこ用など種類を選べます。</p>
 <p class="buy"><a data-aff-name="フィリックス パウチ" data-aff-cat="食事" href="https://hb.afl.rakuten.co.jp/ichiba/5984f8d2.9c7dc2b0.5984f8d3.560194b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnyanzaq%2F405000%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored">楽天市場で見る</a></p>
 </div>
 </div>
@@ -148,19 +149,19 @@ table.cmp th{background:#f7f1de}
 <p class="first-tag">まずこれ</p>
 <a data-aff-name="フィリックス パウチ" data-aff-cat="食事" href="https://hb.afl.rakuten.co.jp/ichiba/5984f8d2.9c7dc2b0.5984f8d3.560194b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnyanzaq%2F405000%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored"><img src="https://tshop.r10s.jp/nyanzaq/cabinet/000/405000.jpg?_ex=200x200&s=0&r=1" alt="フィリックス パウチ 成猫用バラエティ 50g×12袋" loading="lazy"></a>
 <p class="name">フィリックス パウチ 成猫用バラエティ 50g×12袋</p>
-<p class="note">やわらかグリルの基本セットです。販売ページで成猫用・15歳から・18歳から・子ねこ用・ダブルのおいしさなど種類を選べます。</p>
+<p class="note">やわらかグリルの基本セットです。いろいろな味を試せるバラエティなので、その子の好みを探したいときに。販売ページで成猫用・15歳から・子ねこ用など種類を選べます。</p>
 <p class="buy"><a data-aff-name="フィリックス パウチ" data-aff-cat="食事" href="https://hb.afl.rakuten.co.jp/ichiba/5984f8d2.9c7dc2b0.5984f8d3.560194b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnyanzaq%2F405000%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored">楽天市場で見る</a></p>
 </div>
 <div class="card">
 <a data-aff-name="フィリックス パウチ" data-aff-cat="食事" href="https://hb.afl.rakuten.co.jp/ichiba/5984f8d2.9c7dc2b0.5984f8d3.560194b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnyanzaq%2F405000%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored"><img src="https://tshop.r10s.jp/nyanzaq/cabinet/000/405000.jpg?_ex=200x200&s=0&r=1" alt="フィリックス パウチ 15歳から バラエティ 50g×12袋" loading="lazy"></a>
 <p class="name">フィリックス パウチ 15歳から バラエティ 50g×12袋</p>
-<p class="note">食べやすい小さめフレークの高齢猫向けです。販売ページで種類を選べます。</p>
+<p class="note">高齢の子にも食べやすい、小さめフレークの設計です。食が細くなってきたシニアの子の、毎日の楽しみに。販売ページで種類を選べます。</p>
 <p class="buy"><a data-aff-name="フィリックス パウチ" data-aff-cat="食事" href="https://hb.afl.rakuten.co.jp/ichiba/5984f8d2.9c7dc2b0.5984f8d3.560194b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnyanzaq%2F405000%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored">楽天市場で見る</a></p>
 </div>
 <div class="card">
 <a data-aff-name="フィリックス パウチ" data-aff-cat="食事" href="https://hb.afl.rakuten.co.jp/ichiba/5984f8d2.9c7dc2b0.5984f8d3.560194b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnyanzaq%2F405000%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored"><img src="https://tshop.r10s.jp/nyanzaq/cabinet/000/405000.jpg?_ex=200x200&s=0&r=1" alt="フィリックス パウチ 子ねこ用 バラエティ 50g×12袋" loading="lazy"></a>
 <p class="name">フィリックス パウチ 子ねこ用 バラエティ 50g×12袋</p>
-<p class="note">成長期の子ねこに合わせた設計です。販売ページで種類を選べます。</p>
+<p class="note">成長期の子ねこに合わせた設計のバラエティです。いろいろな味に慣れていく時期の食事に。販売ページで種類を選べます。</p>
 <p class="buy"><a data-aff-name="フィリックス パウチ" data-aff-cat="食事" href="https://hb.afl.rakuten.co.jp/ichiba/5984f8d2.9c7dc2b0.5984f8d3.560194b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnyanzaq%2F405000%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored">楽天市場で見る</a></p>
 </div>
 </div>
