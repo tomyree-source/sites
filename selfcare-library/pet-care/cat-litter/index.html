@@ -54,12 +54,13 @@ table.cmp th,table.cmp td{border:1px solid #ddd2b8;padding:7px 9px;text-align:le
 table.cmp th{background:#f7f1de}
 .faq dt{font-weight:bold;margin:1em 0 .2em}
 .faq dd{margin:0 0 .6em}
-.cards{display:flex;flex-wrap:wrap;gap:14px;margin:1em 0}
-.card{width:160px;border:1px solid #e5ddc8;border-radius:12px;padding:12px;background:#fffdf6}
-.card img{width:100%;height:auto;border:1px solid #eee;border-radius:6px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:1em 0}
+@media(min-width:640px){.cards{grid-template-columns:repeat(4,1fr);gap:14px}}
+.card{display:flex;flex-direction:column;box-sizing:border-box;border:1px solid #e5ddc8;border-radius:12px;padding:10px;background:#fffdf6;box-shadow:0 1px 4px rgba(90,70,20,.10)}
+.card img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;border:1px solid #eee;border-radius:6px;box-sizing:border-box}
 .card .name{margin:8px 0 4px;font-size:13px;font-weight:bold;line-height:1.5}
-.card .note{margin:0 0 6px;font-size:12px;color:#555;line-height:1.6}
-.card .buy{margin:0;font-size:12px}
+.card .note{margin:0 0 8px;font-size:12px;color:#555;line-height:1.65}
+.card .buy{margin:auto 0 0;font-size:12px}
 .stamps{border:1px solid #d8e6c8;border-radius:12px;background:#f7fbf2;padding:14px 18px;margin:1.8em 0}
 .stamps h2{border:none;padding:0;margin:.2em 0 .5em}
 .inrec{margin:1.4em 0}
@@ -112,7 +113,7 @@ table.cmp th{background:#f7f1de}
 <p class="first-tag">まずこれ</p>
 <a data-aff-name="紙の猫砂" data-aff-cat="トイレ" href="https://hb.afl.rakuten.co.jp/ichiba/5984fc27.134325de.5984fc28.91e82761/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcat-land%2Fa533439%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="noopener sponsored"><img src="https://tshop.r10s.jp/cat-land/cabinet/10335589/a533439-rank.jpg?downsize=300:*" alt="アイリスオーヤマ 紙の猫砂 7L×6袋" loading="lazy"></a>
 <p class="name">アイリスオーヤマ 紙の猫砂 7L×6袋</p>
-<p class="note">紙タイプで軽く、持ち運びしやすい猫砂です。処分の方法は、お住まいの自治体のルールをご確認ください。</p>
+<p class="note">紙タイプで軽く、買い置きや交換のときの持ち運びがラクなのが助かります。重い砂の持ち運びが負担な方に。処分の方法は、お住まいの自治体のルールをご確認ください。</p>
 <p class="buy"><a data-aff-name="紙の猫砂" data-aff-cat="トイレ" href="https://hb.afl.rakuten.co.jp/ichiba/5984fc27.134325de.5984fc28.91e82761/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcat-land%2Fa533439%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="noopener sponsored">楽天市場で見る</a></p>
 </div>
 </div>
@@ -161,19 +162,19 @@ table.cmp th{background:#f7f1de}
 <div class="card">
 <a data-aff-name="紙の猫砂" data-aff-cat="トイレ" href="https://hb.afl.rakuten.co.jp/ichiba/5984fc27.134325de.5984fc28.91e82761/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcat-land%2Fa533439%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="noopener sponsored"><img src="https://tshop.r10s.jp/cat-land/cabinet/10335589/a533439-rank.jpg?downsize=300:*" alt="アイリスオーヤマ 紙の猫砂 7L×6袋" loading="lazy"></a>
 <p class="name">アイリスオーヤマ 紙の猫砂 7L×6袋</p>
-<p class="note">紙タイプで軽く、持ち運びしやすい猫砂です。処分の方法は、お住まいの自治体のルールをご確認ください。</p>
+<p class="note">紙タイプで軽く、買い置きや交換のときの持ち運びがラクなのが助かります。重い砂の持ち運びが負担な方に。処分の方法は、お住まいの自治体のルールをご確認ください。</p>
 <p class="buy"><a data-aff-name="紙の猫砂" data-aff-cat="トイレ" href="https://hb.afl.rakuten.co.jp/ichiba/5984fc27.134325de.5984fc28.91e82761/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcat-land%2Fa533439%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="noopener sponsored">楽天市場で見る</a></p>
 </div>
 <div class="card">
 <a data-aff-name="猫砂 木質ペレット" data-aff-cat="トイレ" href="https://hb.afl.rakuten.co.jp/ichiba/599add97.1e6e7879.599add98.555ac55d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenelabojapan%2F10000000%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored"><img src="https://shop.r10s.jp/enelabojapan/cabinet/mem_item/06655293/imgrc0075107715.jpg" alt="猫砂 木質ペレット" loading="lazy"></a>
 <p class="name">猫砂 木質ペレット 33L（エネラボ・ジャパン）</p>
-<p class="note">木のペレットタイプの猫砂です。システムトイレで使うタイプで、紙とは違う選択肢になります。</p>
+<p class="note">木のペレットタイプの猫砂です。システムトイレで使うタイプで、紙の砂とは違う選択肢になります。大容量33Lなので、多頭飼いや使う量が多いご家庭の買い置きに。</p>
 <p class="buy"><a data-aff-name="猫砂 木質ペレット" data-aff-cat="トイレ" href="https://hb.afl.rakuten.co.jp/ichiba/599add97.1e6e7879.599add98.555ac55d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenelabojapan%2F10000000%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored">楽天市場で見る</a></p>
 </div>
 <div class="card">
 <a data-aff-name="ニャンとも清潔トイレシート" data-aff-cat="トイレ" href="https://hb.afl.rakuten.co.jp/ichiba/59c4bcc7.b6ebc6a7.59c4bcc8.fa472656/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffujix-sizai%2F4901070575152%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/fujix-sizai/cabinet/shohin00/st/4901070575152n.jpg?_ex=240x240" alt="エステー ニャンとも清潔トイレ 脱臭・抗菌シート" loading="lazy"></a>
 <p class="name">エステー ニャンとも清潔トイレ 脱臭・抗菌シート 12枚×4袋（ケース）</p>
-<p class="note">「ニャンとも清潔トイレ」専用のシート（45×35cm）です。専用システムトイレの下段トレーに敷いて使うもので、他のトイレ用ではありません。ケース販売で、まとめ買い向けです。</p>
+<p class="note">ニャンとも清潔トイレ専用のシート（45×35cm）です。下段トレーに敷くもので、トイレのお手入れをラクにしてくれます。ケース販売なので、使う量が多いご家庭のまとめ買いに。</p>
 <p class="buy"><a data-aff-name="ニャンとも清潔トイレシート" data-aff-cat="トイレ" href="https://hb.afl.rakuten.co.jp/ichiba/59c4bcc7.b6ebc6a7.59c4bcc8.fa472656/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffujix-sizai%2F4901070575152%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored">楽天市場で見る</a></p>
 </div>
 </div>
