@@ -63,6 +63,16 @@ a{color:#7a5c2e}
 .worry{margin:1.2em 0}
 .worry li{margin:.5em 0}
 .pr-note{font-size:12px;color:#666;line-height:1.7}
+
+/* 背景デコ：肉球と黒猫（2026-12-02 本人指示） */
+.bg-deco{position:fixed;inset:0;z-index:5;pointer-events:none;overflow:hidden}
+.bg-deco .paw{position:absolute;line-height:1;opacity:.13;animation:pawFloat 9s ease-in-out infinite}
+@keyframes pawFloat{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-16px) rotate(var(--r,0deg))}}
+.bg-deco .catwalk{position:absolute;bottom:10px;left:0;font-size:54px;line-height:1;animation:catWalk 52s linear infinite}
+.bg-deco .catwalk span{display:inline-block;transform:scaleX(-1);animation:catBob .9s ease-in-out infinite}
+@keyframes catWalk{0%{transform:translateX(-90px)}100%{transform:translateX(105vw)}}
+@keyframes catBob{0%,100%{transform:scaleX(-1) translateY(0)}50%{transform:scaleX(-1) translateY(-5px)}}
+@media (prefers-reduced-motion: reduce){.bg-deco .paw,.bg-deco .catwalk,.bg-deco .catwalk span{animation:none}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -71,6 +81,16 @@ a{color:#7a5c2e}
 </script>
 </head>
 <body>
+<div class="bg-deco" aria-hidden="true">
+<span class="paw" style="top:6%;left:4%;font-size:44px;--r:-18deg;animation-duration:8s">🐾</span>
+<span class="paw" style="top:16%;right:6%;font-size:60px;--r:14deg;animation-duration:11s;animation-delay:-3s">🐾</span>
+<span class="paw" style="top:38%;left:2%;font-size:30px;--r:10deg;animation-duration:7s;animation-delay:-2s">🐾</span>
+<span class="paw" style="top:52%;right:3%;font-size:38px;--r:-10deg;animation-duration:10s;animation-delay:-5s">🐾</span>
+<span class="paw" style="top:70%;left:6%;font-size:52px;--r:22deg;animation-duration:12s;animation-delay:-4s">🐾</span>
+<span class="paw" style="top:84%;right:8%;font-size:28px;--r:-24deg;animation-duration:8s;animation-delay:-1s">🐾</span>
+<span class="paw" style="top:28%;left:44%;font-size:26px;--r:6deg;animation-duration:9s;animation-delay:-6s;opacity:.09">🐾</span>
+<div class="catwalk"><span>🐈‍⬛</span></div>
+</div>
 <main>
 <nav class="crumbs"><a href="../">症状別セルフケア資料</a> ＞ ペットケアコーナー</nav>
 <h1>猫のペットケアコーナー</h1>
