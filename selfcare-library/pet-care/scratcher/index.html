@@ -54,12 +54,13 @@ table.cmp th,table.cmp td{border:1px solid #ddd2b8;padding:7px 9px;text-align:le
 table.cmp th{background:#f7f1de}
 .faq dt{font-weight:bold;margin:1em 0 .2em}
 .faq dd{margin:0 0 .6em}
-.cards{display:flex;flex-wrap:wrap;gap:14px;margin:1em 0}
-.card{width:160px;border:1px solid #e5ddc8;border-radius:12px;padding:12px;background:#fffdf6}
-.card img{width:100%;height:auto;border:1px solid #eee;border-radius:6px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:1em 0}
+@media(min-width:640px){.cards{grid-template-columns:repeat(4,1fr);gap:14px}}
+.card{display:flex;flex-direction:column;box-sizing:border-box;border:1px solid #e5ddc8;border-radius:12px;padding:10px;background:#fffdf6;box-shadow:0 1px 4px rgba(90,70,20,.10)}
+.card img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;border:1px solid #eee;border-radius:6px;box-sizing:border-box}
 .card .name{margin:8px 0 4px;font-size:13px;font-weight:bold;line-height:1.5}
-.card .note{margin:0 0 6px;font-size:12px;color:#555;line-height:1.6}
-.card .buy{margin:0;font-size:12px}
+.card .note{margin:0 0 8px;font-size:12px;color:#555;line-height:1.65}
+.card .buy{margin:auto 0 0;font-size:12px}
 .stamps{border:1px solid #d8e6c8;border-radius:12px;background:#f7fbf2;padding:14px 18px;margin:1.8em 0}
 .stamps h2{border:none;padding:0;margin:.2em 0 .5em}
 .inrec{margin:1.4em 0}
@@ -119,7 +120,7 @@ table.cmp th{background:#f7f1de}
 <p class="first-tag">まずこれ</p>
 <a data-aff-name="キーテイル爪とぎ" data-aff-cat="爪とぎ" href="https://hb.afl.rakuten.co.jp/ichiba/5984fcfa.7f42805c.5984fcfb.e7fff84e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkeytail%2Fcp-016%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="noopener sponsored"><img src="https://tshop.r10s.jp/keytail/cabinet/10549775/original_2609/imgrc0137356050.jpg?downsize=300:*" alt="キーテイル 爪とぎ（段ボール・ソファ型）" loading="lazy"></a>
 <p class="name">キーテイル 爪とぎ（段ボール・ソファ型）</p>
-<p class="note">ベッドにもなるソファ型の段ボール爪とぎです。</p>
+<p class="note">爪とぎとベッドが一緒になったソファ型です。研いだあとそのままくつろげるので、家具で研いでしまう子の「ここで研いでいい場所」作りに。</p>
 <p class="buy"><a data-aff-name="キーテイル爪とぎ" data-aff-cat="爪とぎ" href="https://hb.afl.rakuten.co.jp/ichiba/5984fcfa.7f42805c.5984fcfb.e7fff84e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkeytail%2Fcp-016%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="noopener sponsored">楽天市場で見る</a></p>
 </div>
 </div>
@@ -156,13 +157,13 @@ table.cmp th{background:#f7f1de}
 <div class="card">
 <a data-aff-name="キーテイル爪とぎ" data-aff-cat="爪とぎ" href="https://hb.afl.rakuten.co.jp/ichiba/5984fcfa.7f42805c.5984fcfb.e7fff84e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkeytail%2Fcp-016%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="noopener sponsored"><img src="https://tshop.r10s.jp/keytail/cabinet/10549775/original_2609/imgrc0137356050.jpg?downsize=300:*" alt="キーテイル 爪とぎ（段ボール・ソファ型）" loading="lazy"></a>
 <p class="name">キーテイル 爪とぎ（段ボール・ソファ型）</p>
-<p class="note">ベッドにもなるソファ型の段ボール爪とぎです。</p>
+<p class="note">爪とぎとベッドが一緒になったソファ型です。研いだあとそのままくつろげるので、家具で研いでしまう子の「ここで研いでいい場所」作りに。</p>
 <p class="buy"><a data-aff-name="キーテイル爪とぎ" data-aff-cat="爪とぎ" href="https://hb.afl.rakuten.co.jp/ichiba/5984fcfa.7f42805c.5984fcfb.e7fff84e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkeytail%2Fcp-016%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="noopener sponsored">楽天市場で見る</a></p>
 </div>
 <div class="card">
 <a data-aff-name="PET PINA爪とぎポール" data-aff-cat="爪とぎ" href="https://hb.afl.rakuten.co.jp/ichiba/599adcaa.0e1af1d1.599adcab.dd8d2e99/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnyandemoya%2Fpetpina-pole%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored"><img src="https://shop.r10s.jp/nyandemoya/cabinet/biiino/item/main-image-2/20260716174505_1.jpg" alt="PET PINA 爪とぎポール" loading="lazy"></a>
 <p class="name">PET PINA 爪とぎポール 麻巻き</p>
-<p class="note">麻ひもを巻いたポールタイプの爪とぎです。段ボールとは違う素材を好む猫に。</p>
+<p class="note">麻ひも巻きのポールタイプです。段ボールとは違う素材を好む子や、立って大きく伸びて研ぎたい子に。</p>
 <p class="buy"><a data-aff-name="PET PINA爪とぎポール" data-aff-cat="爪とぎ" href="https://hb.afl.rakuten.co.jp/ichiba/599adcaa.0e1af1d1.599adcab.dd8d2e99/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnyandemoya%2Fpetpina-pole%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored">楽天市場で見る</a></p>
 </div>
 </div>
