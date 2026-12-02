@@ -54,12 +54,13 @@ table.cmp th,table.cmp td{border:1px solid #ddd2b8;padding:7px 9px;text-align:le
 table.cmp th{background:#f7f1de}
 .faq dt{font-weight:bold;margin:1em 0 .2em}
 .faq dd{margin:0 0 .6em}
-.cards{display:flex;flex-wrap:wrap;gap:14px;margin:1em 0}
-.card{width:160px;border:1px solid #e5ddc8;border-radius:12px;padding:12px;background:#fffdf6}
-.card img{width:100%;height:auto;border:1px solid #eee;border-radius:6px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:1em 0}
+@media(min-width:640px){.cards{grid-template-columns:repeat(4,1fr);gap:14px}}
+.card{display:flex;flex-direction:column;box-sizing:border-box;border:1px solid #e5ddc8;border-radius:12px;padding:10px;background:#fffdf6;box-shadow:0 1px 4px rgba(90,70,20,.10)}
+.card img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;border:1px solid #eee;border-radius:6px;box-sizing:border-box}
 .card .name{margin:8px 0 4px;font-size:13px;font-weight:bold;line-height:1.5}
-.card .note{margin:0 0 6px;font-size:12px;color:#555;line-height:1.6}
-.card .buy{margin:0;font-size:12px}
+.card .note{margin:0 0 8px;font-size:12px;color:#555;line-height:1.65}
+.card .buy{margin:auto 0 0;font-size:12px}
 .stamps{border:1px solid #d8e6c8;border-radius:12px;background:#f7fbf2;padding:14px 18px;margin:1.8em 0}
 .stamps h2{border:none;padding:0;margin:.2em 0 .5em}
 .inrec{margin:1.4em 0}
@@ -106,7 +107,7 @@ table.cmp th{background:#f7f1de}
 <p class="first-tag">まずこれ</p>
 <a data-aff-name="ちゅ～る総合栄養食" data-aff-cat="食事" href="https://hb.afl.rakuten.co.jp/ichiba/5987696f.5cbd381c.59876970.0dcb16b5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901133719462%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored"><img src="https://tshop.r10s.jp/rakuten24/cabinet/462/4901133719462.jpg?_ex=200x200&s=0&r=1" alt="ちゅ～る 総合栄養食 まぐろ・かつおバラエティ 40本" loading="lazy"></a>
 <p class="name">ちゅ～る 総合栄養食 まぐろ・かつおバラエティ 40本</p>
-<p class="note">主食に使える総合栄養食タイプ。お魚好きの猫に、まぐろとかつおの味違いです。</p>
+<p class="note">おやつのイメージが強いちゅ～るですが、これは主食に使える総合栄養食タイプです。食欲が落ち気味の子の食事のきっかけや、お魚好きの子の毎日のごはんに。</p>
 <p class="buy"><a data-aff-name="ちゅ～る総合栄養食" data-aff-cat="食事" href="https://hb.afl.rakuten.co.jp/ichiba/5987696f.5cbd381c.59876970.0dcb16b5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901133719462%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored">楽天市場で見る</a></p>
 </div>
 </div>
@@ -153,19 +154,19 @@ table.cmp th{background:#f7f1de}
 <p class="first-tag">まずこれ</p>
 <a data-aff-name="ちゅ～る総合栄養食" data-aff-cat="食事" href="https://hb.afl.rakuten.co.jp/ichiba/5987696f.5cbd381c.59876970.0dcb16b5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901133719462%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored"><img src="https://tshop.r10s.jp/rakuten24/cabinet/462/4901133719462.jpg?_ex=200x200&s=0&r=1" alt="ちゅ～る 総合栄養食 まぐろ・かつおバラエティ 40本" loading="lazy"></a>
 <p class="name">ちゅ～る 総合栄養食 まぐろ・かつおバラエティ 40本</p>
-<p class="note">主食に使える総合栄養食タイプ。お魚好きの猫に、まぐろとかつおの味違いです。</p>
+<p class="note">おやつのイメージが強いちゅ～るですが、これは主食に使える総合栄養食タイプです。食欲が落ち気味の子の食事のきっかけや、お魚好きの子の毎日のごはんに。</p>
 <p class="buy"><a data-aff-name="ちゅ～る総合栄養食" data-aff-cat="食事" href="https://hb.afl.rakuten.co.jp/ichiba/5987696f.5cbd381c.59876970.0dcb16b5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901133719462%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored">楽天市場で見る</a></p>
 </div>
 <div class="card">
 <a data-aff-name="ちゅ～る総合栄養食" data-aff-cat="食事" href="https://hb.afl.rakuten.co.jp/ichiba/5987696f.5cbd381c.59876970.0dcb16b5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901133644306%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored"><img src="https://tshop.r10s.jp/rakuten24/cabinet/306/4901133644306.jpg?_ex=200x200&s=0&r=1" alt="ちゅ～る 総合栄養食 とりささみ・チキンミックスバラエティ 40本" loading="lazy"></a>
 <p class="name">ちゅ～る 総合栄養食 とりささみ・チキンミックスバラエティ 40本</p>
-<p class="note">とりささみ系の総合栄養食タイプ。お魚が苦手な猫にも選びやすいセットです。</p>
+<p class="note">お魚が苦手な子にも選びやすい、とりささみ系の総合栄養食タイプです。味の好みがはっきりしている子の、主食の選択肢に。</p>
 <p class="buy"><a data-aff-name="ちゅ～る総合栄養食" data-aff-cat="食事" href="https://hb.afl.rakuten.co.jp/ichiba/5987696f.5cbd381c.59876970.0dcb16b5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901133644306%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored">楽天市場で見る</a></p>
 </div>
 <div class="card">
 <a data-aff-name="ちゅ～る総合栄養食" data-aff-cat="食事" href="https://hb.afl.rakuten.co.jp/ichiba/5987696f.5cbd381c.59876970.0dcb16b5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F542097%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored"><img src="https://tshop.r10s.jp/rakuten24/cabinet/097/542097.jpg?_ex=200x200&s=0&r=1" alt="ちゅ～る 総合栄養食 子ねこ用 まぐろ 96本" loading="lazy"></a>
 <p class="name">ちゅ～る 総合栄養食 子ねこ用 まぐろ 96本</p>
-<p class="note">1歳までの子ねこ向けの総合栄養食タイプです。</p>
+<p class="note">1歳までの子ねこ向けに作られた総合栄養食タイプです。小さな体でたくさん食べる成長期の、毎日の食事に。</p>
 <p class="buy"><a data-aff-name="ちゅ～る総合栄養食" data-aff-cat="食事" href="https://hb.afl.rakuten.co.jp/ichiba/5987696f.5cbd381c.59876970.0dcb16b5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F542097%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="noopener sponsored">楽天市場で見る</a></p>
 </div>
 </div>
