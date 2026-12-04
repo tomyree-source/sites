@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#202b3b">
+<title>ボードゲームハウス・さんちゃご｜遊ぼう、つながろう。｜島根県浜田市</title>
+<meta name="description" content="島根県浜田市のボードゲームハウス・さんちゃご。約300種類のボードゲーム、初心者・お一人様も歓迎。浜田駅から徒歩8分。">
+<style>
+:root{--navy:#202b3b;--navy2:#29394d;--gold:#d6ad59;--ivory:#f4f0e8;--green:#5a725f;--ink:#263142;--muted:#667080;--paper:#fffdf8;--line:#e7dfd0;--shadow:0 18px 50px #1722351a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.75}a{color:inherit}button{font:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+.topline{height:7px;background:linear-gradient(90deg,var(--green),var(--gold),var(--green))}
+header{position:sticky;top:0;z-index:20;background:#202b3bee;color:var(--ivory);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff20}
+.nav{min-height:76px;display:flex;align-items:center;gap:24px}.brand{text-decoration:none;font-weight:900;letter-spacing:.06em;font-size:19px;line-height:1.15}.brand small{display:block;font-size:9px;letter-spacing:.24em;color:#d8c79f;margin-top:5px}.brand-mark{color:var(--gold);margin-right:8px}.links{display:flex;gap:23px;margin-left:auto;font-size:13px}.links a{text-decoration:none;color:#e8e3d8}.links a:hover{color:var(--gold)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 20px;border-radius:4px;background:var(--gold);color:#202b3b;text-decoration:none;font-weight:850;border:1px solid var(--gold);transition:transform .2s,box-shadow .2s}.nav-cta{font-size:13px;padding:10px 16px}.btn:hover,.nav-cta:hover{transform:translateY(-3px);box-shadow:0 9px 24px #d6ad5944}.btn.outline{background:transparent;color:var(--ivory);border-color:#ffffff70}.menu{display:none;background:none;border:1px solid #ffffff55;color:white;border-radius:4px;padding:8px 11px}
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:690px;display:grid;align-items:center;color:var(--ivory);background:radial-gradient(ellipse at 78% 34%,#5a725f88,transparent 35%),linear-gradient(120deg,#172334,#26394a 65%,#344b46)}
+.hero:before,.hero:after{content:"";position:absolute;z-index:-1;pointer-events:none}.hero:before{inset:0;background-image:linear-gradient(30deg,transparent 48%,#ffffff0a 49%,#ffffff0a 50%,transparent 51%),linear-gradient(150deg,transparent 48%,#ffffff0a 49%,#ffffff0a 50%,transparent 51%);background-size:72px 72px;mask-image:linear-gradient(90deg,transparent,#000)}
+.hero:after{width:560px;height:560px;border:1px solid #d6ad5940;border-radius:50%;right:-120px;top:45px;box-shadow:0 0 0 34px #d6ad5908,0 0 0 68px #d6ad5906}
+.hero-inner{padding:92px 0 78px;position:relative}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:.32em;font-weight:900}.hero h1{font-family:Georgia,"Yu Mincho",serif;font-size:clamp(44px,7vw,82px);line-height:1.16;letter-spacing:.04em;margin:20px 0}.hero h1 em{font-style:normal;color:var(--gold);display:inline-block}.lead{font-size:clamp(15px,2vw,18px);max-width:590px;color:#e6e3dc}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{border:1px solid #ffffff55;border-radius:99px;padding:5px 13px;font-size:12px;background:#ffffff0c}.hero-stats{display:flex;gap:0;margin-top:58px;border-top:1px solid #ffffff30;max-width:700px}.stat{padding:18px 30px 0 0;margin-right:30px;border-right:1px solid #ffffff30}.stat:last-child{border:0}.stat b{display:block;font:700 30px Georgia;color:var(--gold);line-height:1.2}.stat span{font-size:11px;color:#d4d8dc}
+.floating-die{position:absolute;right:13%;top:25%;width:160px;height:160px;border:1px solid #d6ad5966;border-radius:24px;transform:rotate(18deg);display:grid;place-items:center;color:#d6ad59;font-size:90px;opacity:.6;animation:float 6s ease-in-out infinite}.spark{position:absolute;width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 18px var(--gold);animation:drift 7s ease-in-out infinite}.s1{right:12%;top:17%}.s2{right:38%;top:12%;animation-delay:-2s}.s3{right:8%;bottom:23%;animation-delay:-4s}.s4{left:42%;bottom:12%;animation-delay:-1s}
+@keyframes float{0%,100%{transform:translateY(0) rotate(18deg)}50%{transform:translateY(-18px) rotate(25deg)}}@keyframes drift{0%,100%{transform:translateY(0);opacity:.3}50%{transform:translateY(-32px);opacity:1}}
+.section{padding:88px 0}.section.dark{background:var(--navy);color:var(--ivory)}.section-head{margin-bottom:34px}.kicker{font-size:11px;letter-spacing:.28em;color:var(--green);font-weight:900}.dark .kicker{color:var(--gold)}h2{font-family:Georgia,"Yu Mincho",serif;font-size:clamp(30px,4vw,44px);line-height:1.3;margin:8px 0 12px}.sub{color:var(--muted);max-width:680px;margin:0}.dark .sub{color:#c5cbd0}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:var(--paper);border:1px solid var(--line);padding:26px;border-radius:8px;box-shadow:var(--shadow);position:relative;overflow:hidden}.feature:after{content:"";position:absolute;width:95px;height:95px;border:1px solid #d6ad5966;border-radius:50%;right:-36px;top:-36px}.feature .symbol{font-size:28px;color:var(--green)}.feature h3{margin:12px 0 6px;font-size:18px}.feature p{color:var(--muted);font-size:14px;margin:0}
+.diagnostic{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.game-panel{background:#f4f0e8;color:var(--ink);padding:30px;border-radius:10px;box-shadow:0 20px 55px #0003}.die-button{width:116px;height:116px;border:2px solid var(--gold);border-radius:22px;background:white;color:var(--navy);font-size:66px;display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 0 #b28a3d;transition:transform .15s}.die-button:active{transform:translateY(5px);box-shadow:0 3px 0 #b28a3d}.roll-row{display:flex;align-items:center;gap:24px}.result{margin-top:22px;min-height:95px;background:white;border-left:4px solid var(--gold);padding:16px 18px;border-radius:4px}.result strong{display:block;font-size:18px;color:var(--green)}.result p{font-size:14px;margin:5px 0 0;color:var(--muted)}
+.game-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.game-card{min-height:220px;padding:22px;border-radius:8px;background:linear-gradient(145deg,#fffdf8,#eee5d3);color:var(--ink);box-shadow:var(--shadow);border:1px solid #e2d7c3;position:relative;overflow:hidden;transition:transform .25s}.game-card:hover{transform:translateY(-8px) rotate(-1deg)}.game-card:after{content:attr(data-mark);position:absolute;right:12px;bottom:-28px;font-size:100px;color:#d6ad5930;font-family:Georgia}.game-card small{font-weight:900;letter-spacing:.15em;color:var(--green)}.game-card h3{font:700 22px Georgia,"Yu Mincho",serif;margin:16px 0 8px}.game-card p{font-size:13px;color:var(--muted);max-width:220px}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.pricebox,.accessbox{background:var(--paper);border:1px solid var(--line);padding:28px;border-radius:8px}.price-row{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}.price-row:last-child{border:0}.price-row strong{color:var(--green)}.notice{font-size:12px;color:var(--muted);margin-top:15px}.accessbox p{margin:8px 0}.accessbox a{color:var(--green);font-weight:800}.maplink{display:inline-block;margin-top:15px}
+.cta-band{padding:58px 30px;background:linear-gradient(115deg,#405b4b,#202b3b);color:white;text-align:center;border-radius:10px;position:relative;overflow:hidden}.cta-band h2{color:var(--gold)}.cta-band p{color:#e2e5e0}.cta-band .btn{margin-top:12px}
+footer{background:#172231;color:#d8dce0;padding:34px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot small{color:#aeb7c0}
+.secret{position:fixed;right:16px;bottom:16px;z-index:30;width:56px;height:56px;border-radius:50%;border:1px solid var(--gold);background:var(--navy);color:var(--gold);font-size:25px;cursor:pointer;box-shadow:0 8px 25px #0003;transition:transform .2s}.secret:hover{transform:rotate(20deg) scale(1.08)}.toast{position:fixed;right:16px;bottom:84px;z-index:30;background:var(--gold);color:var(--navy);padding:13px 18px;border-radius:7px;box-shadow:var(--shadow);max-width:min(330px,calc(100% - 32px));font-weight:800;display:none}.toast.show{display:block;animation:pop .3s ease}@keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:850px){.links{gap:12px}.links a{font-size:12px}.nav-cta{display:none}.game-grid{grid-template-columns:repeat(2,1fr)}.floating-die{right:7%;width:120px;height:120px;font-size:68px}}
+@media(max-width:640px){.wrap{width:min(100% - 30px,560px)}.nav{min-height:66px}.links{display:none;position:absolute;left:0;right:0;top:66px;background:var(--navy);padding:18px 22px 22px;flex-direction:column;gap:14px;border-top:1px solid #ffffff22}.links.open{display:flex}.menu{display:block;margin-left:auto}.hero{min-height:720px}.hero-inner{padding:85px 0 42px}.hero h1{font-size:clamp(42px,12vw,62px)}.floating-die{width:82px;height:82px;border-radius:14px;font-size:48px;right:9%;top:10%;opacity:.45}.hero-stats{gap:0;margin-top:40px}.stat{padding-right:12px;margin-right:12px}.stat b{font-size:23px}.stat span{font-size:10px}.section{padding:64px 0}.feature-grid,.diagnostic,.visit-grid{grid-template-columns:1fr}.game-grid{grid-template-columns:1fr 1fr;gap:10px}.game-card{min-height:200px;padding:17px}.game-card h3{font-size:18px}.roll-row{gap:16px}.die-button{width:92px;height:92px;font-size:52px}.game-panel{padding:22px}.foot{display:block}.foot small{display:block;margin-top:10px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header><div class="wrap nav">
+<a class="brand" href="#top"><span class="brand-mark">✦</span>さんちゃご<small>BOARD GAME HOUSE · HAMADA</small></a>
+<nav class="links" id="navlinks"><a href="#about">さんちゃごって？</a><a href="#diagnosis">サイコロ診断</a><a href="#games">ゲームカード</a><a href="#price">料金・アクセス</a></nav>
+<a class="nav-cta" href="tel:09083606677">☎ 電話で問い合わせ</a><button class="menu" id="menuBtn" aria-label="メニューを開く" aria-expanded="false">☰</button>
+</div></header>
+<main id="top">
+<section class="hero"><span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span><span class="spark s4"></span><div class="floating-die" aria-hidden="true">⚄</div>
+<div class="wrap hero-inner"><div class="eyebrow">HAMADA, SHIMANE · BOARD GAME HOUSE</div>
+<h1>遊ぼう、<br><em>つながろう。</em></h1>
+<p class="lead">テーブルを囲めば、初めましても仲間になる。約300種類のボードゲームと、新しい出会いが待っている浜田の遊び場。</p>
+<div class="chips"><span class="chip">初心者歓迎</span><span class="chip">お一人様OK</span><span class="chip">ルール説明あり</span><span class="chip">グループ利用OK</span></div>
+<div class="hero-actions"><a class="btn" href="#price">お店の情報を見る <span>→</span></a><a class="btn outline" href="#diagnosis">運命のゲームを診断</a></div>
+<div class="hero-stats"><div class="stat"><b>300+</b><span>ボードゲーム</span></div><div class="stat"><b>8 min</b><span>浜田駅から徒歩</span></div><div class="stat"><b>23:00</b><span>夜まで営業</span></div></div>
+</div></section>
+<section class="section" id="about"><div class="wrap"><div class="section-head"><div class="kicker">WELCOME TO SANCHAGO</div><h2>ゲームを知らなくても、<br>ここから始められる。</h2><p class="sub">さんちゃごは、遊びをきっかけに人と人がつながるボードゲームハウス。スタッフがルールを案内するので、初めての方も気軽にどうぞ。</p></div>
+<div class="feature-grid"><article class="feature"><div class="symbol">♟</div><h3>はじめてでも安心</h3><p>遊び方がわからなくても大丈夫。人数や好みに合わせてゲーム選びをサポート。</p></article><article class="feature"><div class="symbol">✧</div><h3>ひとりでも楽しめる</h3><p>お一人様も歓迎。相席や交流を希望する場合はスタッフに声をかけてください。</p></article><article class="feature"><div class="symbol">♜</div><h3>遊び方は無限大</h3><p>パーティーゲームからじっくり考える戦略系まで。友達同士も、家族も、仲間同士も。</p></article></div>
+</div></section>
+<section class="section dark" id="diagnosis"><div class="wrap diagnostic"><div><div class="kicker">ROLL THE DICE</div><h2>今日のあなたに、<br>ぴったりの遊びは？</h2><p class="sub">サイコロを振って、今日の気分に合うゲームタイプを占ってみよう。結果は毎回ランダム！</p></div>
+<div class="game-panel"><div class="roll-row"><button class="die-button" id="roll" aria-label="サイコロを振る">⚄</button><div><strong>運命のダイス</strong><p style="margin:4px 0;color:#667080;font-size:13px">ボタンを押して運試し！</p><span style="font-size:11px;color:#5a725f;font-weight:800;letter-spacing:.12em">YOUR GAME QUEST</span></div></div><div class="result" id="result" aria-live="polite"><strong>冒険の準備はできた？</strong><p>サイコロを振ると、今日のおすすめタイプが表示されます。</p></div></div>
+</div></section>
+<section class="section" id="games"><div class="wrap"><div class="section-head"><div class="kicker">PICK YOUR ADVENTURE</div><h2>ゲームカードをめくろう。</h2><p class="sub">その日のメンバーや気分に合わせて、遊び方を選んでみよう。実際のタイトルは来店時にスタッフへ相談を。</p></div>
+<div class="game-grid"><article class="game-card" data-mark="♛"><small>01 · PARTY</small><h3>みんなでワイワイ</h3><p>笑って盛り上がりたい日に。初対面同士でも楽しめるタイプ。</p></article><article class="game-card" data-mark="♞"><small>02 · STRATEGY</small><h3>頭脳で勝負</h3><p>じっくり考えて作戦を練る。勝負にこだわりたいあなたへ。</p></article><article class="game-card" data-mark="♡"><small>03 · COOPERATE</small><h3>力を合わせよう</h3><p>みんなで相談しながらゴールを目指す協力プレイ。</p></article><article class="game-card" data-mark="✦"><small>04 · ROLE PLAY</small><h3>物語の主人公に</h3><p>TRPGなど、物語の世界に入り込んで冒険する遊び方。</p></article></div>
+</div></section>
+<section class="section" id="price"><div class="wrap"><div class="section-head"><div class="kicker">VISIT US</div><h2>遊びに来る前に。</h2><p class="sub">営業時間・料金などの基本情報です。イベント開催や臨時営業は、来店前にお電話でご確認ください。</p></div>
+<div class="visit-grid"><div class="pricebox"><h3 style="margin-top:0">料金・営業時間</h3><div class="price-row"><span>基本料金</span><strong>30分 300円</strong></div><div class="price-row"><span>平日最大</span><strong>1,500円</strong></div><div class="price-row"><span>土日祝最大</span><strong>2,500円</strong></div><div class="price-row"><span>平日</span><strong>17:00–23:00</strong></div><div class="price-row"><span>土日祝</span><strong>13:00–23:00</strong></div><div class="price-row"><span>定休日</span><strong>火曜日</strong></div><p class="notice">※ワンドリンク注文制。料金・営業状況は変更される場合があります。最新情報は店舗へご確認ください。</p></div>
+<div class="accessbox"><h3 style="margin-top:0">アクセス</h3><p><strong>ボードゲームハウス・さんちゃご</strong></p><p>〒697-0033<br>島根県浜田市朝日町70-10</p><p>JR浜田駅から徒歩約8分</p><p>無料駐車場 5台</p><p>電話：<a href="tel:09083606677">090-8360-6677</a></p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=島根県浜田市朝日町70-10" target="_blank" rel="noopener">Googleマップで場所を確認 ↗</a><p style="margin-top:20px"><a class="btn" href="tel:09083606677">電話で問い合わせる</a></p></div></div>
+<div class="cta-band" style="margin-top:42px"><div class="kicker">YOUR NEXT ADVENTURE STARTS HERE</div><h2>次の休日は、盤を囲もう。</h2><p>初めてでも、一人でも。さんちゃごで新しい遊びに出会おう。</p><a class="btn" href="tel:09083606677">☎ 090-8360-6677</a></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>✦ ボードゲームハウス・さんちゃご</strong><br>遊ぼう、つながろう。</div><small>〒697-0033 島根県浜田市朝日町70-10<br>掲載情報は公開情報をもとに作成しています。最新の営業情報は店舗へご確認ください。</small></div></footer>
+<button class="secret" id="secret" aria-label="隠しキャラクターを探す" title="なにかいる？">✦</button><div class="toast" id="toast" role="status">隠しキャラクター発見！「サンチャゴの旅人」が現れた！ 🎲</div>
+<script>
+const results=[
+["パーティーの冒険者","今日は笑顔と会話が主役。みんなでワイワイ盛り上がるゲームを選んでみよう。"],
+["知略の軍師","作戦を立てて勝負する日。じっくり考える戦略ゲームがおすすめ。"],
+["絆をつなぐ協力者","仲間と力を合わせよう。協力型ゲームで一体感を楽しんで。"],
+["物語の探検家","未知の世界へ出発！TRPGや物語を楽しめるゲームがぴったり。"],
+["ひらめきの魔法使い","直感と発想を楽しもう。想像力を使うゲームを選んでみて。"],
+["勝負師のチャレンジャー","今日は真剣勝負。短時間で熱くなれる対戦ゲームはいかが？"]
+];
+const faces=["⚀","⚁","⚂","⚃","⚄","⚅"];
+const roll=document.getElementById("roll"),result=document.getElementById("result");
+roll.addEventListener("click",()=>{const n=Math.floor(Math.random()*6);roll.textContent=faces[n];result.innerHTML="<strong>"+results[n][0]+"</strong><p>"+results[n][1]+"</p>";});
+const menu=document.getElementById("menuBtn"),links=document.getElementById("navlinks");
+menu.addEventListener("click",()=>{const open=links.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));});
+links.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{links.classList.remove("open");menu.setAttribute("aria-expanded","false");}));
+let found=false;document.getElementById("secret").addEventListener("click",()=>{const t=document.getElementById("toast");if(!found){found=true;t.textContent="隠しキャラクター発見！「サンチャゴの旅人」が現れた！ 🎲";}else{t.textContent="旅人は今日も冒険中。また会いに来てね！";}t.classList.add("show");clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.classList.remove("show"),3200);});
+</script>
+</body></html>
