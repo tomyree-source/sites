@@ -164,7 +164,7 @@ table.info th{width:32%;font-family:"Shippori Mincho",serif;font-weight:600;whit
 <li><strong>重さの出方を簡単にメモする：</strong>「よく眠れた日の朝は軽い」「枕を替えた週から気になる」など、朝の感じ方と前日の過ごし方を簡単に残しておくと、自分の傾向を知る手がかりになり、受診の際にも伝えやすくなります。</li>
 </ul>
 <p>大切なのは、一度に全部を変えようとしないことです。布団の中の小さな動きひとつ、枕の高さの見直しひとつから試し、自分の生活に合うものを少しずつ残してみてください。痛みやしびれがあるときに無理に動かしたり強く押したりすることは避け、まずは休むことを優先しましょう。週末の過ごし方から肩こりを見直したい方は、コラム「<a href="shumatsu-katakori.html">芦屋で週末に整えたい肩こり</a>」もご覧ください。</p>
-<div class="selfcare-video" style="background:#f7f3ea;border:1px solid #d9c9a3;border-radius:12px;padding:18px 20px;margin:22px 0"><h3 style="margin:0 0 6px;font-size:16.5px">動画で見るセルフケア</h3><p style="margin:0 0 4px;font-size:14px">このページのセルフケアは、動画でも紹介しています。動きの流れを確認しながら、無理のない範囲でどうぞ。</p><p style="margin:10px 0"><a href="https://youtu.be/R8iJONZan9g" target="_blank" rel="noopener" style="display:inline-block;background:#1d2a4a;color:#fff;font-weight:700;padding:12px 24px;border-radius:999px;text-decoration:none;font-size:14.5px;letter-spacing:.03em">▶ スマホ首が気になる｜椅子に座ってできる首・肩の小さなリセット（YouTube）</a></p></div>
+<div class="selfcare-video" style="background:#f7f3ea;border:1px solid #d9c9a3;border-radius:12px;padding:18px 20px;margin:22px 0"><h3 style="margin:0 0 6px;font-size:16.5px">動画で見るセルフケア</h3><p style="margin:0 0 4px;font-size:14px">このページのセルフケアは、動画でも紹介しています。動きの流れを確認しながら、無理のない範囲でどうぞ。</p><div class="yt-facade" data-yt="R8iJONZan9g" role="button" tabindex="0" aria-label="動画を再生する" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#111;cursor:pointer;margin:10px 0"><img src="https://i.ytimg.com/vi/R8iJONZan9g/hqdefault.jpg" alt="スマホ首が気になる｜椅子に座ってできる首・肩の小さなリセット" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:62px;height:62px;border-radius:50%;background:rgba(29,42,74,.9);color:#fff;display:flex;align-items:center;justify-content:center;font-size:23px;padding-left:4px">&#9654;</span></span></div></div>
 <h2>受診の目安</h2>
 <p>次のような場合は、整形外科など医療機関への相談を検討してみてください。</p>
 <ul>
@@ -426,6 +426,14 @@ else if(m==='line'){el.href='https://social-plugins.line.me/lineit/share?url='+e
 else if(m==='fb'){el.href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(u);el.addEventListener('click',function(){fire('facebook');});}
 else if(m==='copy'){el.addEventListener('click',function(){fire('copy');if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(function(){el.textContent='コピーしました';setTimeout(function(){el.textContent='リンクをコピー';},2000);},function(){window.prompt('URLをコピーしてください',u);});}else{window.prompt('URLをコピーしてください',u);}});}
 });})();
+</script>
+
+<script>
+document.querySelectorAll('.yt-facade').forEach(function(el){
+  function play(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+el.getAttribute('data-yt')+'?autoplay=1&rel=0';f.style.cssText='width:100%;aspect-ratio:16/9;border:0;display:block;border-radius:10px';f.setAttribute('allow','accelerometer;autoplay;encrypted-media;picture-in-picture');f.allowFullscreen=true;f.title='セルフケア動画';el.parentNode.replaceChild(f,el);}
+  el.addEventListener('click',play);
+  el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();play();}});
+});
 </script>
 </body>
 </html>
