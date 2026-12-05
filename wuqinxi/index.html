@@ -24,8 +24,25 @@ th{background:#f3ecd9}
 nav.toc ol{margin:.4em 0 .2em 1.4em}
 nav.toc li{margin:.25em 0}
 .sitefoot{font-size:.9rem;color:#6b5d43}
+/* 下部フローティングバー＋ハンバーガーメニュー（スマホファースト） */
+body{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
+.bottomnav{position:fixed;left:0;right:0;bottom:0;z-index:1000}
+.bottomnav-bar{background:rgba(255,253,248,.97);border-top:1px solid #e5dcc8;box-shadow:0 -2px 10px rgba(43,38,32,.08);padding-bottom:env(safe-area-inset-bottom,0px)}
+.bottomnav-inner{max-width:880px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bottomnav-title{font-size:.92rem;color:#6b5d43;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.menu-btn{display:inline-flex;align-items:center;gap:10px;background:#b98a2f;color:#fff;border:0;border-radius:999px;padding:11px 20px;font-size:1rem;font-family:inherit;line-height:1.2;cursor:pointer;flex:none}
+.menu-btn:active{background:#a37a29}
+.burger{display:inline-flex;flex-direction:column;justify-content:center;gap:4px;width:20px}
+.burger span{display:block;height:2px;background:#fff;border-radius:2px}
+.menu-panel{position:absolute;left:0;right:0;bottom:100%;display:none;background:#fff;border-top:1px solid #e5dcc8;box-shadow:0 -6px 18px rgba(43,38,32,.14);max-height:70vh;overflow-y:auto}
+.menu-panel.open{display:block}
+.menu-panel ul{list-style:none;margin:0 auto;padding:6px 18px;max-width:880px}
+.menu-panel li{border-bottom:1px solid #f0e8d5;margin:0}
+.menu-panel li:last-child{border-bottom:0}
+.menu-panel a{display:block;padding:12px 4px;color:#2b2620;text-decoration:none}
+.menu-panel a:hover,.menu-panel a:active{color:#b98a2f}
 </style></head><body><div class="wrap">
-<h1>焦国瑞気功</h1>
+<h1 id="top">焦国瑞気功</h1>
 <p class="sub">五禽戯と気功養生の総合サイト ― 全25動・功法・鍼灸・系譜・発言集</p>
 <div class="card">
 <p>焦国瑞（1923–1997）は、中国の気功家・鍼灸家です。「気功養生」の体系を築き、五禽戯をはじめ多くの功法を教え、ドイツを中心に海外でも長く指導しました。このサイトは、焦国瑞の気功に関する調査と制作資料を統合した総合サイトです。五禽戯の全25動と動作解説（セラフィナ版イラスト）を中心に、気功養生の体系、五禽戯以外の功法、鍼灸術、師匠と弟子たちの系譜、発言集、日本への伝播と著作リストを収めています。</p>
@@ -1073,4 +1090,48 @@ figcaption{font-size:.9rem;color:#5c4c26;margin-top:4px;text-align:left}
 </div>
 
 <div class="card sitefoot">焦国瑞気功 ― 五禽戯と気功養生の総合サイト<br>本サイトは、焦国瑞の気功に関する調査・制作資料をまとめたものです。内容は資料の紹介であり、医療行為の指導書ではありません。出典は巻末の「出典一覧」、確認できていない点は「未確認事項」に分けてあります。</div>
-</div></body></html>
+</div>
+<div class="bottomnav">
+<nav class="menu-panel" id="menuPanel" aria-hidden="true" aria-label="サイト内メニュー">
+<ul>
+<li><a href="#jiao">1. 焦国瑞と気功養生</a></li>
+<li><a href="#wuqinxi">2. 五禽戯 ― 全25動＋準備功・収功</a></li>
+<li><a href="#meridian">3. 経絡の解釈 ― 同名経ループと五丹田</a></li>
+<li><a href="#hu">4. 胡耀貞の五禽戯 ― 内功としての五禽戯</a></li>
+<li><a href="#other">5. 他の功法</a></li>
+<li><a href="#acupuncture">6. 鍼灸術</a></li>
+<li><a href="#words">7. 焦国瑞の言葉 ― 発言集</a></li>
+<li><a href="#japan">8. 日本への伝播と著作</a></li>
+<li><a href="#appendix">9. 巻末 ― 映像資料・出典一覧・未確認事項</a></li>
+<li><a href="#top">目次（トップ）へ戻る</a></li>
+</ul>
+</nav>
+<div class="bottomnav-bar">
+<div class="bottomnav-inner">
+<span class="bottomnav-title">焦国瑞気功 ― 五禽戯と気功養生</span>
+<button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menuPanel" aria-label="メニューを開く"><span class="burger" aria-hidden="true"><span></span><span></span><span></span></span>メニュー</button>
+</div>
+</div>
+</div>
+<script>
+(function(){
+  var btn=document.getElementById('menuBtn');
+  var panel=document.getElementById('menuPanel');
+  function setOpen(open){
+    panel.classList.toggle('open',open);
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    panel.setAttribute('aria-hidden',open?'false':'true');
+    btn.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く');
+  }
+  btn.addEventListener('click',function(){
+    setOpen(!panel.classList.contains('open'));
+  });
+  panel.addEventListener('click',function(e){
+    if(e.target.closest('a')){ setOpen(false); }
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){ setOpen(false); }
+  });
+})();
+</script>
+</body></html>
