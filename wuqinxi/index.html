@@ -28,6 +28,12 @@ ol{margin:.4em 0 .4em 1.2em;padding:0}
 .search-results a:hover,.search-results a:active{color:#b98a2f}
 .menu-panel .searchbox{max-width:880px;margin:0;padding:10px 18px 2px}
 .note{font-size:.9rem;color:#6b5d43}
+.appendix-note{margin:.5em 0 0}
+details.accordion{background:#fff;border:1px solid #e5dcc8;border-radius:10px;padding:10px 16px;margin:14px 0}
+details.accordion>summary{cursor:pointer;font-weight:bold;color:#6b5d43;padding:4px 0}
+details.accordion>summary:focus-visible{outline:2px solid #b98a2f;outline-offset:3px}
+details.accordion:target{border-color:#b98a2f;box-shadow:0 0 0 2px rgba(185,138,47,.18)}
+details.accordion:has(:target){border-color:#b98a2f}
 .de{color:#8a7a52;font-size:.92rem}
 ul{margin:.4em 0 .4em 1.2em;padding:0}
 table{border-collapse:collapse;width:100%;margin:.6em 0}
@@ -1346,6 +1352,7 @@ figcaption{font-size:.9rem;color:#5c4c26;margin-top:4px;text-align:left}
 
 
 <h2 id="appendix">巻末　映像資料 ― 動画リンクと販売映像</h2>
+<p class="note appendix-note">本文中に「未確認」と記した点は、巻末の<a href="#appendix-unconfirmed">未確認事項</a>にまとめています。</p>
 <div class="card">
 <p>焦国瑞本人が五禽戯を演じる動画は、2026年11月12日の調査では、YouTube、Vimeo、Dailymotion、Bilibili、Youku、ニコニコ動画などの公開プラットフォーム上では見つからなかった。本人の映像は、ドイツで販売されているDVD3点（後掲）にのみ残されている。焦の25動版を教える公開動画として確認できたのは、弟子・継承者による次の2系統だけである（調査の詳細は調査報告「焦国瑞気功 五禽戯 動画調査」による）。</p>
 </div>
@@ -1392,6 +1399,8 @@ figcaption{font-size:.9rem;color:#5c4c26;margin-top:4px;text-align:left}
 </div>
 
 <h2>巻末　出典一覧</h2>
+<details class="accordion" id="appendix-sources"><summary>出典一覧を開く</summary>
+
 <h3>第一部（五禽戯）の出典</h3>
 <div class="card">
 <ul class="src-list">
@@ -1596,8 +1605,10 @@ figcaption{font-size:.9rem;color:#5c4c26;margin-top:4px;text-align:left}
 </ul>
 <p class="note">本資料の引用画像（資料図）は、学習・研究目的で、出典を明記して引用したものです。各画像の権利は、それぞれの権利者に帰属します。</p>
 </div>
-
+</details>
 <h2>巻末　未確認事項</h2>
+<details class="accordion" id="appendix-unconfirmed" open><summary>未確認事項の一覧</summary>
+
 <div class="card">
 <p>以下は2026年11月12日〜28日の調査で確定できなかった事項である。本文ではこれらを確定情報として扱っていない。</p>
 <ol>
@@ -1652,6 +1663,7 @@ figcaption{font-size:.9rem;color:#5c4c26;margin-top:4px;text-align:left}
 </ol>
 <p class="note">本書は2026年11月28日時点の調査と既存の制作資料に基づく。内容は資料の紹介であり、医療行為の指導書ではない。</p>
 </div>
+</details>
 
 <div class="card sitefoot">焦国瑞気功 ― 五禽戯と気功養生の総合サイト<br>本サイトは、焦国瑞の気功に関する調査・制作資料をまとめたものです。内容は資料の紹介であり、医療行為の指導書ではありません。出典は巻末の「出典一覧」、確認できていない点は「未確認事項」に分けてあります。</div>
 </div>
@@ -1722,6 +1734,17 @@ figcaption{font-size:.9rem;color:#5c4c26;margin-top:4px;text-align:left}
   var idx=heads.map(function(h){
     return {el:h,text:(h.textContent||'').replace(/\s+/g,' ').replace(/^\s+|\s+$/g,'')};
   });
+  function openAccordionTarget(){
+    if(!location.hash){ return; }
+    var target=null;
+    try{ target=document.querySelector(location.hash); }catch(e){ return; }
+    if(!target){ return; }
+    if(target.matches && target.matches('details.accordion')){ target.open=true; }
+    var acc=target.closest ? target.closest('details.accordion') : null;
+    if(acc){ acc.open=true; }
+  }
+  window.addEventListener('hashchange',openAccordionTarget);
+  openAccordionTarget();
   function norm(s){ return (s||'').replace(/\s+/g,'').toLowerCase(); }
   document.querySelectorAll('.searchbox').forEach(function(box){
     var input=box.querySelector('input');
@@ -1741,6 +1764,8 @@ figcaption{font-size:.9rem;color:#5c4c26;margin-top:4px;text-align:left}
         a.addEventListener('click',function(e){
           e.preventDefault();
           list.hidden=true;
+          var acc=it.el.closest('details.accordion');
+          if(acc){ acc.open=true; }
           if(it.el.id){ location.hash=it.el.id; }
           else{ it.el.scrollIntoView({behavior:'smooth',block:'start'}); }
         });
