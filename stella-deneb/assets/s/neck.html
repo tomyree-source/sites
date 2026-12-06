@@ -368,7 +368,7 @@
         <h3>張りやすいタイミングを知る</h3>
         <p>首の張りが出やすいのは、画面作業が長く続いた日だけとは限りません。大雪で移動に時間と体力を使った日、重い荷物を持った日、眠りの浅かった翌朝など、きっかけは人によって異なります。一週間ほど、張りを強く感じたタイミングを簡単にメモしておくと、ご自身のパターンが見えてきます。パターンが分かれば、忙しくなる前に休息やケアの時間を確保するなど、先回りの対策が立てやすくなります。</p>
 
-        <div class="selfcare-video" style="background:#f7f3ea;border:1px solid #d9c9a3;border-radius:12px;padding:18px 20px;margin:22px 0"><h3 style="margin:0 0 6px;font-size:16.5px">動画で見るセルフケア</h3><p style="margin:0 0 4px;font-size:14px">このページのセルフケアは、動画でも紹介しています。動きの流れを確認しながら、無理のない範囲でどうぞ。</p><div class="yt-facade" data-yt="R8iJONZan9g" role="button" tabindex="0" aria-label="動画を再生する" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#111;cursor:pointer;margin:10px 0"><img src="https://i.ytimg.com/vi/R8iJONZan9g/hqdefault.jpg" alt="スマホ首が気になる｜椅子に座ってできる首・肩の小さなリセット" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:62px;height:62px;border-radius:50%;background:rgba(29,42,74,.9);color:#fff;display:flex;align-items:center;justify-content:center;font-size:23px;padding-left:4px">&#9654;</span></span></div></div>
+        
         <h2>首こりは、肩と背中とあわせて見る</h2>
         <p>首の張りを訴える方の多くは、肩や背中にも同じようなこわばりを抱えています。これは、首・肩・背中が一続きの筋肉や筋膜でつながり、姿勢の影響を共有しているためです。首だけを集中的に揉んでも、背中が丸まった姿勢のままでは、頭の位置が変わらず、首への負担が戻りやすくなります。逆に、背中や肩甲骨まわりが動きやすくなると、頭の位置も整いやすくなり、首の後ろ側の筋肉が頑張りすぎなくて済むようになります。セルフケアでも、首の運動だけでなく肩回しや胸を開くストレッチを組み合わせることが、結果的に首の楽さにつながります。当サロンの施術でもこの考え方を大切にし、首まわりだけに絞らず、肩・背中を含めた全体のバランスを見ながら進めていきます。</p>
 
@@ -615,12 +615,5 @@ else if(m==='copy'){el.addEventListener('click',function(){fire('copy');if(navig
 });})();
 </script>
 
-<script>
-document.querySelectorAll('.yt-facade').forEach(function(el){
-  function play(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+el.getAttribute('data-yt')+'?autoplay=1&rel=0';f.style.cssText='width:100%;aspect-ratio:16/9;border:0;display:block;border-radius:10px';f.setAttribute('allow','accelerometer;autoplay;encrypted-media;picture-in-picture');f.allowFullscreen=true;f.title='セルフケア動画';el.parentNode.replaceChild(f,el);}
-  el.addEventListener('click',play);
-  el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();play();}});
-});
-</script>
 </body>
 </html>
