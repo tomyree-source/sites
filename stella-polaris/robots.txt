@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://tomyree-source.github.io/sites/stella-polaris/sitemap.xml
