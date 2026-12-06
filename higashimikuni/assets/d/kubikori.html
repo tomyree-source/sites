@@ -205,7 +205,7 @@ footer a{color:var(--teal)}
 <p>蒸しタオルを首の後ろに5分ほど当てる、入浴で首まで湯船に浸かるなど、温める習慣を取り入れます。とくに冷房の効いた場所で過ごした日や、朝の張りが強い日に向いています。</p>
 <h3>セルフケア4：枕の高さの見直し</h3>
 <p>仰向けで寝たときに、首の後ろのカーブが自然に支えられ、あごが上がりすぎ・下がりすぎない高さが目安です。バスタオルを折って高さを微調整しながら、数日単位で試してみてください。朝の張りの変化が判断材料になります。</p>
-<div class="selfcare-video" style="background:#f7f3ea;border:1px solid #d9c9a3;border-radius:12px;padding:18px 20px;margin:22px 0"><h3 style="margin:0 0 6px;font-size:16.5px">動画で見るセルフケア</h3><p style="margin:0 0 4px;font-size:14px">このページのセルフケアは、動画でも紹介しています。動きの流れを確認しながら、無理のない範囲でどうぞ。</p><div class="yt-facade" data-yt="R8iJONZan9g" role="button" tabindex="0" aria-label="動画を再生する" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#111;cursor:pointer;margin:10px 0"><img src="https://i.ytimg.com/vi/R8iJONZan9g/hqdefault.jpg" alt="スマホ首が気になる｜椅子に座ってできる首・肩の小さなリセット" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:62px;height:62px;border-radius:50%;background:rgba(29,42,74,.9);color:#fff;display:flex;align-items:center;justify-content:center;font-size:23px;padding-left:4px">&#9654;</span></span></div></div>
+
 <h2>⑦ 場面別の注意</h2>
 <ul>
 <li><strong>デスクワーク中</strong>：画面との距離は腕を伸ばした先が目安です。近づきすぎ・遠すぎはどちらも頭の前出につながります。1時間に一度は席を立ち、首を小さく左右に倒してリセットしてください。</li>
@@ -270,12 +270,5 @@ else if(m==='copy'){el.addEventListener('click',function(){fire('copy');if(navig
 });})();
 </script>
 
-<script>
-document.querySelectorAll('.yt-facade').forEach(function(el){
-  function play(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+el.getAttribute('data-yt')+'?autoplay=1&rel=0';f.style.cssText='width:100%;aspect-ratio:16/9;border:0;display:block;border-radius:10px';f.setAttribute('allow','accelerometer;autoplay;encrypted-media;picture-in-picture');f.allowFullscreen=true;f.title='セルフケア動画';el.parentNode.replaceChild(f,el);}
-  el.addEventListener('click',play);
-  el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();play();}});
-});
-</script>
 </body>
 </html>
