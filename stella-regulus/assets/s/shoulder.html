@@ -369,7 +369,7 @@
         <h3>枕の高さを確かめる</h3>
         <p>朝起きた直後から肩が張っている日が続くなら、枕が合っていないサインかもしれません。仰向けで首のカーブが自然に支えられ、呼吸がしやすい高さが目安です。タオルを重ねて高さを少しずつ変え、数日単位で試してみると、自分に合う感覚がつかめてきます。</p>
 
-        <div class="selfcare-video" style="background:#f7f3ea;border:1px solid #d9c9a3;border-radius:12px;padding:18px 20px;margin:22px 0"><h3 style="margin:0 0 6px;font-size:16.5px">動画で見るセルフケア</h3><p style="margin:0 0 4px;font-size:14px">このページのセルフケアは、動画でも紹介しています。動きの流れを確認しながら、無理のない範囲でどうぞ。</p><div class="yt-facade" data-yt="R8iJONZan9g" role="button" tabindex="0" aria-label="動画を再生する" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#111;cursor:pointer;margin:10px 0"><img src="https://i.ytimg.com/vi/R8iJONZan9g/hqdefault.jpg" alt="スマホ首が気になる｜椅子に座ってできる首・肩の小さなリセット" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:62px;height:62px;border-radius:50%;background:rgba(29,42,74,.9);color:#fff;display:flex;align-items:center;justify-content:center;font-size:23px;padding-left:4px">&#9654;</span></span></div></div>
+        
         <h2>忙しい日々の中で、続けるために</h2>
         <p>セルフケアは「時間が取れたらやる」ものにすると、忙しい日ほど後回しになります。おすすめは、既にある行動にくっつけることです。お店の開店準備の前に肩回し、帰宅して着替えたらストレッチ、湯船に浸かりながら首をゆっくり回す。1回1分でも、毎日積み重なれば、肩まわりの巡りを保つ助けになります。また、張りの強さは週の半ばと週末、繁忙期とそうでない時期でも変わります。自分の「張りやすい曜日のパターン」を知っておくと、忙しくなる前に休息やケアの予定を置くなど、先回りの工夫ができるようになります。自分の手の届く範囲のケアと、届かない背中側のケアは別物です。背中や肩甲骨の内側は、サロンの施術に任せる部分として切り分けておくと、無理なく長く付き合っていけます。</p>
 
@@ -616,12 +616,5 @@ else if(m==='copy'){el.addEventListener('click',function(){fire('copy');if(navig
 });})();
 </script>
 
-<script>
-document.querySelectorAll('.yt-facade').forEach(function(el){
-  function play(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+el.getAttribute('data-yt')+'?autoplay=1&rel=0';f.style.cssText='width:100%;aspect-ratio:16/9;border:0;display:block;border-radius:10px';f.setAttribute('allow','accelerometer;autoplay;encrypted-media;picture-in-picture');f.allowFullscreen=true;f.title='セルフケア動画';el.parentNode.replaceChild(f,el);}
-  el.addEventListener('click',play);
-  el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();play();}});
-});
-</script>
 </body>
 </html>
