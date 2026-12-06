@@ -363,7 +363,7 @@
         <h3>股関節まわりを動かす</h3>
         <p>椅子に座り、片方の足首を反対の膝の上に乗せて、背筋を伸ばしたまま上体を少し前に倒します。お尻の外側が心地よく伸びる位置で15秒ほど保ち、左右を替えて行います。股関節の動きが固いと、腰がその分を代償して動くことがあります。腰だけでなく、その隣の関節をゆるめることも腰のケアにつながります。</p>
 
-        <div class="selfcare-video" style="background:#f7f3ea;border:1px solid #d9c9a3;border-radius:12px;padding:18px 20px;margin:22px 0"><h3 style="margin:0 0 6px;font-size:16.5px">動画で見るセルフケア</h3><p style="margin:0 0 4px;font-size:14px">このページのセルフケアは、動画でも紹介しています。動きの流れを確認しながら、無理のない範囲でどうぞ。</p><div class="yt-facade" data-yt="G5Ee5bMD3UI" role="button" tabindex="0" aria-label="動画を再生する" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#111;cursor:pointer;margin:10px 0"><img src="https://i.ytimg.com/vi/G5Ee5bMD3UI/hqdefault.jpg" alt="座りっぱなしで腰が重い｜椅子でできる3つの切り替え" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:62px;height:62px;border-radius:50%;background:rgba(29,42,74,.9);color:#fff;display:flex;align-items:center;justify-content:center;font-size:23px;padding-left:4px">&#9654;</span></span></div><div class="yt-facade" data-yt="ToMVEr4AsZw" role="button" tabindex="0" aria-label="動画を再生する" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#111;cursor:pointer;margin:10px 0"><img src="https://i.ytimg.com/vi/ToMVEr4AsZw/hqdefault.jpg" alt="反り腰が気になる｜仰向けで確かめる3つの整え方" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:62px;height:62px;border-radius:50%;background:rgba(29,42,74,.9);color:#fff;display:flex;align-items:center;justify-content:center;font-size:23px;padding-left:4px">&#9654;</span></span></div></div>
+        
         <h2>腰と長く付き合うコツ</h2>
         <p>腰のケアは、一度に長く行うよりも、短いものを一日のあちこちに散らす方が続けやすくなります。立ち上がる回数を増やす、湯上がりに膝抱えストレッチをする、といった具合に、すでにある習慣の直後にくっつけてしまうのがコツです。重さの出方は、仕事量や季節、睡眠でも変わります。ご自身の「重くなりやすいタイミング」を知っておくと、忙しい週の前に休息やケアの予定を入れるなど、先回りの対策も立てやすくなります。セルフケアでまかないきれない部分は、無理に自分だけで抱え込まず、サロンの施術のような外からのケアと組み合わせていくことが現実的な考え方です。重さの記録を簡単に残しておくことも、長い付き合いでは役に立ちます。重かった日と、その日の仕事や睡眠を一行だけ書き留める。数週間分たまると、自分なりの傾向が見えてきて、対策の優先順位がつけやすくなります。記録は完璧である必要はなく、続けること自体に意味があります。</p>
 
@@ -610,12 +610,5 @@ else if(m==='copy'){el.addEventListener('click',function(){fire('copy');if(navig
 });})();
 </script>
 
-<script>
-document.querySelectorAll('.yt-facade').forEach(function(el){
-  function play(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+el.getAttribute('data-yt')+'?autoplay=1&rel=0';f.style.cssText='width:100%;aspect-ratio:16/9;border:0;display:block;border-radius:10px';f.setAttribute('allow','accelerometer;autoplay;encrypted-media;picture-in-picture');f.allowFullscreen=true;f.title='セルフケア動画';el.parentNode.replaceChild(f,el);}
-  el.addEventListener('click',play);
-  el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();play();}});
-});
-</script>
 </body>
 </html>
