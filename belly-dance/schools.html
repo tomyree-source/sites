@@ -1248,6 +1248,19 @@
 </section>
 
 
+<aside class="self-ad-222" style="max-width:680px;margin:32px auto;padding:24px 20px;border:1px solid #d8cfc0;border-radius:12px;background:#faf7f1;font-family:'Noto Sans JP',sans-serif;color:#2b2620;">
+  <p style="margin:0 0 6px;font-size:12px;letter-spacing:.08em;color:#8a7a5c;">222工房｜教室向け集客支援</p>
+  <h3 style="margin:0 0 10px;font-size:20px;line-height:1.5;">ベリーダンス教室のホームページ、作ります。</h3>
+  <p style="margin:0 0 14px;font-size:14px;line-height:1.9;">
+    施術歴30年のセラピストが、同業者のために作るホームページ制作と集客支援。
+    クラスの紹介から体験レッスンの案内まで、現場の目線で対応します。
+    「作りたいけど手が回らない」を、まるごとお手伝いします。
+  </p>
+  <p style="margin:0 0 16px;font-size:13px;line-height:1.8;color:#5c5344;">
+    ホームページ制作 ¥50,000〜／SEO初期設計 ¥20,000／LINE公式設定 ¥13,000（いずれも税込・ココナラ受付）
+  </p>
+  <a href="https://coconala.com/services/4502132" data-self-ad="services" style="display:inline-block;padding:12px 28px;border-radius:999px;background:#2b2620;color:#faf7f1;font-size:14px;text-decoration:none;">サービスを見る</a>
+</aside>
 <footer class="site">
 <div class="wrap">
 <a class="brand" href="index.html">ベリーダンス手帖<small style="color:var(--gold-bright)">BELLY DANCE NOTEBOOK</small></a>
@@ -1972,11 +1985,13 @@ if (prefSel && grid) {
     if (a.classList && a.classList.contains("site-link")) {
       school = (a.textContent || "").replace(/\s+/g, " ").trim().slice(0, 80);
     }
+    var selfAd = a.getAttribute ? (a.getAttribute("data-self-ad") || "") : "";
     window.gtag("event", "outbound_click", {
       site_id: "belly-dance",
       link_url: a.href,
       page_path: location.pathname,
-      school: school
+      school: school,
+      self_ad: selfAd
     });
   });
 })();
