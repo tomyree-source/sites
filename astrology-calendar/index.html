@@ -164,6 +164,8 @@ body[data-lang="en"] h1,body[data-lang="en"] h2,body[data-lang="en"] h3{letter-s
   .chip .v{font-size:1.05rem}
   .chip-top .v{font-size:.98rem}
   .chip-top .v .st{font-size:.6rem;letter-spacing:0;margin-left:5px}
+  .chip{min-width:0}
+  .chip .v{white-space:normal;overflow-wrap:anywhere}
   .chip-moon{display:none}
 }
 section{padding:44px 0 8px}
@@ -415,7 +417,7 @@ footer .footer-sns a svg{width:16px;height:16px}
 <header class="hero">
   <div class="hero-grid">
     <div class="hero-copy">
-      <p class="hero-eyebrow"><span class="sky">TODAY'S SKY</span><span class="hdate">2026年12月23日（水）</span></p>
+      <p class="hero-eyebrow"><span class="sky">TODAY'S SKY</span><span class="hdate">2026年12月24日（木）</span></p>
       <h1>今日の星空と、<br>あなたの星座。</h1>
       <p class="hero-sub">Swiss Ephemerisによる実際の惑星位置から、今日の運勢、月の満ち欠け、星の節目を読み解きます。</p>
       <p class="hero-actions">
@@ -430,48 +432,51 @@ footer .footer-sns a svg{width:16px;height:16px}
     </figure>
   </div>
   <div class="hero-chips" role="list" aria-label="今日の星空データ">
-    <div class="chip chip-moon" role="listitem"><span class="k">月の星座</span><span class="v">双子座</span></div>
-    <div class="chip" role="listitem"><span class="k">月齢</span><span class="v">13.5<span class="u">・満月に近づく</span></span></div>
-    <div class="chip chip-top" role="listitem"><span class="k">今日の1位</span><span class="v">双子座<span class="st">★★★★★</span></span></div>
+    <div class="chip chip-moon" role="listitem"><span class="k">月の星座</span><span class="v">蟹座</span></div>
+    <div class="chip" role="listitem"><span class="k">月齢</span><span class="v">14.7<span class="u">・満月（蟹座満月）</span></span></div>
+    <div class="chip chip-top" role="listitem"><span class="k">今日の1位</span><span class="v">蟹座<span class="st">★★★★★</span></span></div>
   </div>
 </header>
 
 <main class="wrap">
 
 <section id="today">
-  <div class="sec-head"><h2>今日の星空</h2><span class="en">TODAY'S SKY — 2026.12.23</span></div>
-  <p class="note">下の位置はすべて2026年12月23日 09:00（日本時間）に Swiss Ephemeris で計算した黄道上の位置です。月は双子座16°01′にあり、月齢13.5で満月に近づく時期です（満月は明日12月24日・蟹座）。この日のイングレス（星座の移動）はありません。最もタイトな角度は太陽と海王星のスクエア（誤差0.5°）で、見通しや約束ごとは言葉にして確かめるほど安心できそうです。一方、水星と木星のトライン（誤差1.2°）と太陽と木星のトライン（誤差4.3°）、太陽と水星の合（誤差5.5°）が重なり、学びや発信、言葉での表現には前向きな追い風も感じられそうです。火星と天王星のスクエア（誤差5.8°）もあるため、予定の変更には柔軟に対応するとよさそうです。</p>
+  <div class="sec-head"><h2>今日の星空</h2><span class="en">TODAY'S SKY — 2026.12.24</span></div>
+  <p class="note">下の位置はすべて2026年12月24日 09:00（日本時間）に Swiss Ephemeris で計算した黄道上の位置です。月は蟹座1°17′にあり、月齢14.7で満月ごろです（蟹座満月）。本日のイングレスは、月が蟹座へ移動したことです。太陽と月のオポジション（誤差0.9°）で満月を迎えます。最もタイトな角度は月と海王星のスクエア（誤差0.4°）と太陽と海王星のスクエア（誤差0.5°）で、見通しや約束は言葉にして確かめるほど安心できそうです。一方、水星と木星のトライン（誤差0.4°）と太陽と木星のトライン（誤差5.3°）が重なり、学びや発信には前向きな追い風も感じられそうです。</p>
   <div class="skygrid">
     <div class="panel">
       <h3>惑星の位置</h3>
       <table>
-        <tr><th>太陽</th><td>山羊座 1°09′</td><td></td></tr>
-        <tr><th>月</th><td>双子座 16°01′</td><td>満月に近づく</td></tr>
-        <tr><th>水星</th><td>射手座 25°39′</td><td></td></tr>
-        <tr><th>金星</th><td>蠍座 14°49′</td><td></td></tr>
-        <tr><th>火星</th><td>乙女座 8°25′</td><td></td></tr>
-        <tr><th>木星</th><td>獅子座 26°51′</td><td><span class="retro">逆行中</span></td></tr>
-        <tr><th>土星</th><td>牡羊座 8°03′</td><td></td></tr>
-        <tr><th>天王星</th><td>双子座 2°35′</td><td><span class="retro">逆行中</span></td></tr>
+        <tr><th>太陽</th><td>山羊座 2°10′</td><td></td></tr>
+        <tr><th>月</th><td>蟹座 1°17′</td><td>満月（蟹座満月）</td></tr>
+        <tr><th>水星</th><td>射手座 27°13′</td><td></td></tr>
+        <tr><th>金星</th><td>蠍座 15°45′</td><td></td></tr>
+        <tr><th>火星</th><td>乙女座 8°37′</td><td></td></tr>
+        <tr><th>木星</th><td>獅子座 26°49′</td><td><span class="retro">逆行中</span></td></tr>
+        <tr><th>土星</th><td>牡羊座 8°05′</td><td></td></tr>
+        <tr><th>天王星</th><td>双子座 2°33′</td><td><span class="retro">逆行中</span></td></tr>
         <tr><th>海王星</th><td>牡羊座 1°38′</td><td></td></tr>
-        <tr><th>冥王星</th><td>水瓶座 4°05′</td><td></td></tr>
+        <tr><th>冥王星</th><td>水瓶座 4°07′</td><td></td></tr>
       </table>
       <p class="note">逆行は、地球から見て惑星が後ろへ動くように見える期間のこと。詳しくは<a href="#learn-mercury">学びコーナー「水星逆行とは」</a>へ。</p>
     </div>
     <div class="panel">
       <h3>今日の主なアスペクト（角度）</h3>
       <ul class="aspect-list">
-        <li><strong>太陽 □ 海王星（スクエア）</strong> ― 山羊座の太陽と牡羊座の海王星が緊張の角度（誤差0.5°）。本日最もタイトな角度で、見通しや約束ごとは言葉にして確かめるとよさそうです。</li>
-        <li><strong>天王星 ⚹ 海王星（セクスタイル）</strong> ― 双子座の天王星と牡羊座の海王星が穏やかに調和する角度（誤差1.0°）。ひらめきと想像力が静かに重なりやすい配置です。</li>
-        <li><strong>水星 △ 木星（トライン）</strong> ― 射手座の水星と獅子座の木星が調和する角度（誤差1.2°）。学びや発信、言葉での表現に前向きな追い風がありそうな配置です。</li>
-        <li><strong>天王星 △ 冥王星（トライン）</strong> ― 双子座の天王星と水瓶座の冥王星が調和する角度（誤差1.5°）。ゆっくりと時代の空気が入れ替わっていく、長期的な追い風の角度です。</li>
+        <li><strong>月 □ 海王星（スクエア）</strong> ― 蟹座の月と牡羊座の海王星が緊張の角度（誤差0.4°）。本日最もタイトな角度の一つで、見通しや約束は言葉にして確かめるとよさそうです。</li>
+        <li><strong>水星 △ 木星（トライン）</strong> ― 射手座の水星と獅子座の木星が調和する角度（誤差0.4°）。学びや発信、言葉での表現に前向きな追い風がありそうな配置です。</li>
+        <li><strong>太陽 □ 海王星（スクエア）</strong> ― 山羊座の太陽と牡羊座の海王星が緊張の角度（誤差0.5°）。見通しや約束ごとは言葉にして確かめると安心できそうです。</li>
+        <li><strong>太陽 ☍ 月（オポジション）</strong> ― 山羊座の太陽と蟹座の月が向かい合う角度（誤差0.9°）。蟹座満月を示す角度です。</li>
+        <li><strong>天王星 ⚹ 海王星（セクスタイル）</strong> ― 双子座の天王星と牡羊座の海王星が穏やかに調和する角度（誤差0.9°）。ひらめきと想像力が静かに重なりやすい配置です。</li>
+        <li><strong>天王星 △ 冥王星（トライン）</strong> ― 双子座の天王星と水瓶座の冥王星が調和する角度（誤差1.6°）。ゆっくりと時代の空気が入れ替わっていく、長期的な追い風の角度です。</li>
         <li><strong>海王星 ⚹ 冥王星（セクスタイル）</strong> ― 牡羊座の海王星と水瓶座の冥王星が穏やかに調和する角度（誤差2.5°）。大きな流れの切り替えが静かに進みやすい配置です。</li>
         <li><strong>土星 ⚹ 冥王星（セクスタイル）</strong> ― 牡羊座の土星と水瓶座の冥王星が穏やかに調和する角度（誤差4.0°）。地道な積み重ねを形にする作業が合いそうです。</li>
-        <li><strong>太陽 △ 木星（トライン）</strong> ― 山羊座の太陽と獅子座の木星が調和する角度（誤差4.3°）。前向きな手応えを感じやすく、学びや挑戦に追い風がありそうな配置です。</li>
-        <li><strong>太陽 ☌ 水星（合）</strong> ― 山羊座の太陽と射手座の水星が重なる角度（誤差5.5°）。考えを言葉にまとめる作業がはかどりやすい配置です。</li>
+        <li><strong>月 ☍ 水星（オポジション）</strong> ― 蟹座の月と射手座の水星が向かい合う角度（誤差4.1°）。気持ちと言葉のバランスを確かめるとよさそうです。</li>
+        <li><strong>水星 □ 海王星（スクエア）</strong> ― 射手座の水星と牡羊座の海王星が緊張の角度（誤差4.4°）。連絡や約束は、曖昧なままにせず確認を挟むとよさそうです。</li>
+        <li><strong>太陽 ☌ 水星（合）</strong> ― 山羊座の太陽と射手座の水星が重なる角度（誤差4.9°）。考えを言葉にまとめる作業がはかどりやすい配置です。</li>
+        <li><strong>太陽 △ 木星（トライン）</strong> ― 山羊座の太陽と獅子座の木星が調和する角度（誤差5.3°）。前向きな手応えを感じやすく、学びや挑戦に追い風がありそうな配置です。</li>
         <li><strong>木星 □ 天王星（スクエア）</strong> ― 獅子座の木星と双子座の天王星が緊張の角度（誤差5.7°）。広げすぎず、変化のペースを落として確かめると合いやすい配置です。</li>
-        <li><strong>火星 □ 天王星（スクエア）</strong> ― 乙女座の火星と双子座の天王星が緊張の角度（誤差5.8°）。予定の変更には柔軟に対応するとよさそうです。</li>
-        <li><strong>水星 □ 海王星（スクエア）</strong> ― 射手座の水星と牡羊座の海王星が緊張の角度（誤差6.0°）。連絡や約束は、曖昧なままにせず確認を挟むとよさそうです。</li>
+        <li><strong>太陽 □ 土星（スクエア）</strong> ― 山羊座の太陽と牡羊座の土星が緊張の角度（誤差5.9°）。責任の重い話は確認を挟みながら進めるとよさそうです。</li>
       </ul>
     </div>
   </div>
@@ -482,22 +487,22 @@ footer .footer-sns a svg{width:16px;height:16px}
 
   <div class="guide" style="margin-top:18px" aria-label="ルーナのひとこと">
     <img src="assets/guide-luna.webp" alt="公式キャラクター、星読み見習い月詠ルーナの設定イラスト">
-    <p><strong>ルーナのひとこと（星読み見習い・月詠ルーナ）</strong><br>「今日は12月23日（水）、月は双子座16°01′・月齢13.5です。明日は蟹座の満月。太陽と海王星のタイトな角度があるので、大事な見通しは言葉にして確かめて。でも水星と木星の穏やかな角度で、学びや発信には追い風もありそうです。木星と天王星が逆行中なので、広げた計画や変えたいことは急がず見直す時間が合いそうですよ。1位の双子座のみなさん、素敵な一日になりますように。――月詠ルーナ」</p>
+    <p><strong>ルーナのひとこと（星読み見習い・月詠ルーナ）</strong><br>「今日は12月24日（木）、クリスマスイブに蟹座の満月です。月は蟹座1°17′・月齢14.7。月と海王星、太陽と海王星のタイトな角度があるので、大事な約束は言葉にして確かめて。水星と木星の穏やかな角度で、学びや発信には追い風もありそうです。木星と天王星が逆行中なので、広げた計画は急がず見直す時間が合いそうですよ。1位の蟹座のみなさん、素敵な満月の日になりますように。――月詠ルーナ」</p>
   </div>
 
   <div class="sec-head" id="ranking" style="margin-top:38px;scroll-margin-top:84px"><h2>今日の運勢ランキング</h2><span class="en">RANKING</span></div>
   <div class="rank">
-    <a href="#gemini"><span class="no">1</span><span><span class="nm">双子座</span><br><span class="st">★★★★★</span></span></a>
-    <a href="#sagittarius"><span class="no">2</span><span><span class="nm">射手座</span><br><span class="st">★★★★★</span></span></a>
-    <a href="#leo"><span class="no">3</span><span><span class="nm">獅子座</span><br><span class="st">★★★★☆</span></span></a>
-    <a href="#capricorn"><span class="no">4</span><span><span class="nm">山羊座</span><br><span class="st">★★★★☆</span></span></a>
-    <a href="#libra"><span class="no">5</span><span><span class="nm">天秤座</span><br><span class="st">★★★★☆</span></span></a>
-    <a href="#aquarius"><span class="no">6</span><span><span class="nm">水瓶座</span><br><span class="st">★★★☆☆</span></span></a>
-    <a href="#aries"><span class="no">7</span><span><span class="nm">牡羊座</span><br><span class="st">★★★☆☆</span></span></a>
-    <a href="#virgo"><span class="no">8</span><span><span class="nm">乙女座</span><br><span class="st">★★★☆☆</span></span></a>
-    <a href="#taurus"><span class="no">9</span><span><span class="nm">牡牛座</span><br><span class="st">★★★☆☆</span></span></a>
-    <a href="#cancer"><span class="no">10</span><span><span class="nm">蟹座</span><br><span class="st">★★☆☆☆</span></span></a>
-    <a href="#scorpio"><span class="no">11</span><span><span class="nm">蠍座</span><br><span class="st">★★☆☆☆</span></span></a>
+    <a href="#cancer"><span class="no">1</span><span><span class="nm">蟹座</span><br><span class="st">★★★★★</span></span></a>
+    <a href="#capricorn"><span class="no">2</span><span><span class="nm">山羊座</span><br><span class="st">★★★★★</span></span></a>
+    <a href="#sagittarius"><span class="no">3</span><span><span class="nm">射手座</span><br><span class="st">★★★★☆</span></span></a>
+    <a href="#leo"><span class="no">4</span><span><span class="nm">獅子座</span><br><span class="st">★★★★☆</span></span></a>
+    <a href="#taurus"><span class="no">5</span><span><span class="nm">牡牛座</span><br><span class="st">★★★★☆</span></span></a>
+    <a href="#virgo"><span class="no">6</span><span><span class="nm">乙女座</span><br><span class="st">★★★☆☆</span></span></a>
+    <a href="#scorpio"><span class="no">7</span><span><span class="nm">蠍座</span><br><span class="st">★★★☆☆</span></span></a>
+    <a href="#libra"><span class="no">8</span><span><span class="nm">天秤座</span><br><span class="st">★★★☆☆</span></span></a>
+    <a href="#aquarius"><span class="no">9</span><span><span class="nm">水瓶座</span><br><span class="st">★★★☆☆</span></span></a>
+    <a href="#aries"><span class="no">10</span><span><span class="nm">牡羊座</span><br><span class="st">★★☆☆☆</span></span></a>
+    <a href="#gemini"><span class="no">11</span><span><span class="nm">双子座</span><br><span class="st">★★☆☆☆</span></span></a>
     <a href="#pisces"><span class="no">12</span><span><span class="nm">魚座</span><br><span class="st">★★☆☆☆</span></span></a>
   </div>
   <p class="note">ランキングは今日の月の位置とアスペクトの重なり方をもとにした目安です。順位が低くても「悪い日」という意味ではなく、静かに過ごす工夫が活きる日と読んでください。</p>
@@ -505,16 +510,16 @@ footer .footer-sns a svg{width:16px;height:16px}
   <div class="cards" style="margin-top:18px">
     <article class="sign el-water" id="cancer">
       <header><div><h3>蟹座</h3><span class="dates">6/22〜7/22</span></div><span class="glyph">♋</span></header>
-      <div class="stars">★★☆☆☆</div>
-      <p class="overall">10位 ― 明日12月24日は蟹座の満月。満月前日で気持ちの波を感じやすい時期です。身近な人との時間を大切にし、気持ちの整理は急がない過ごし方が合いそうです。</p>
-      <div class="mini"><span><b>恋愛</b>　安心できる相手との時間が合いやすい。</span><span><b>仕事</b>　抱え込みすぎず分担を相談するとよさそう。</span><span><b>金運</b>　家のものへの支出は必要なものから。</span></div>
-      <div class="lucky"><span>ラッキーアイテム：温かいスープ</span><span>ラッキーカラー：パールホワイト</span></div>
+      <div class="stars">★★★★★</div>
+      <p class="overall">1位 ― 月が蟹座に入り、そのまま蟹座で満月を迎える主役の日。気持ちが満ちる分、身近な人との時間や居場所を大切にする過ごし方が合いそうです。月と海王星のスクエア（0.4°）もあるので、大事な約束は言葉にして確かめると安心です。</p>
+      <div class="mini"><span><b>恋愛</b>　安心できる相手との時間が合いやすい。</span><span><b>仕事</b>　身近な人のサポートが力になりそう。</span><span><b>金運</b>　家のものへの支出は必要なものから。</span></div>
+      <div class="lucky"><span>ラッキーアイテム：キャンドル</span><span>ラッキーカラー：パールホワイト</span></div>
     </article>
 
     <article class="sign el-water" id="scorpio">
       <header><div><h3>蠍座</h3><span class="dates">10/24〜11/22</span></div><span class="glyph">♏</span></header>
-      <div class="stars">★★☆☆☆</div>
-      <p class="overall">11位 ― 金星が蠍座にあり、好きなことや大切な人への気持ちが深まりやすい配置です。表立ったアスペクトは少ない静かな日なので、大事な話は結論を急がず、落ち着いた時間に言葉を選ぶとよさそうです。</p>
+      <div class="stars">★★★☆☆</div>
+      <p class="overall">7位 ― 金星が蠍座にあり、月のある蟹座とは水の星座同士で気持ちが通いやすい配置です。大切な人への気持ちが深まりやすい一方、大事な話は結論を急がず落ち着いた時間に。</p>
       <div class="mini"><span><b>恋愛</b>　深い話は落ち着いた時間に。</span><span><b>仕事</b>　裏側の確認や見直し作業がはかどりやすい。</span><span><b>金運</b>　人とのお金の話は条件を確認してから。</span></div>
       <div class="lucky"><span>ラッキーアイテム：ダークチョコレート</span><span>ラッキーカラー：ボルドー</span></div>
     </article>
@@ -522,7 +527,7 @@ footer .footer-sns a svg{width:16px;height:16px}
     <article class="sign el-water" id="pisces">
       <header><div><h3>魚座</h3><span class="dates">2/19〜3/20</span></div><span class="glyph">♓</span></header>
       <div class="stars">★★☆☆☆</div>
-      <p class="overall">12位 ― 海王星が魚座の守護星で、その海王星が太陽とスクエア（誤差0.5°）、水星ともスクエアを組む日です。見通しや連絡は曖昧なままにせず言葉にして確かめ、決断は急がない方が合いそうです。</p>
+      <p class="overall">12位 ― 魚座の守護星・海王星が、月（0.4°）・太陽（0.5°）・水星とスクエアを組む日です。見通しや連絡は曖昧なままにせず言葉にして確かめ、決断は急がない方が合いそうです。静かに過ごす工夫が活きる日と読んでください。</p>
       <div class="mini"><span><b>恋愛</b>　相手の言葉を確認すると安心できそう。</span><span><b>仕事</b>　曖昧な依頼は書面で確認を。</span><span><b>金運</b>　曖昧な契約や誘いは即決しない方が安心。</span></div>
       <div class="lucky"><span>ラッキーアイテム：アロマミスト</span><span>ラッキーカラー：シーグリーン</span></div>
     </article>
@@ -530,31 +535,31 @@ footer .footer-sns a svg{width:16px;height:16px}
     <article class="sign el-fire" id="leo">
       <header><div><h3>獅子座</h3><span class="dates">7/23〜8/22</span></div><span class="glyph">♌</span></header>
       <div class="stars">★★★★☆</div>
-      <p class="overall">3位 ― 木星が獅子座で逆行中ですが、太陽と水星がともに木星とトラインを組みます。広げた計画を見直しながら、表現や挑戦に前向きな手応えを感じやすい日です。木星と天王星のスクエアもあるので、変化はペースを落として確かめるとよさそうです。</p>
+      <p class="overall">4位 ― 木星が獅子座で逆行中ですが、水星と太陽がともに木星とトラインを組みます。広げた計画を見直しながら、表現や挑戦に前向きな手応えを感じやすい日です。木星と天王星のスクエアもあるので、変化はペースを落として。</p>
       <div class="mini"><span><b>恋愛</b>　明るい声かけが距離を縮めそう。</span><span><b>仕事</b>　見直しを挟むと大きな流れに乗りやすい日。</span><span><b>金運</b>　勢いの支出は内訳を確認してから。</span></div>
       <div class="lucky"><span>ラッキーアイテム：星柄のポーチ</span><span>ラッキーカラー：ゴールド</span></div>
     </article>
 
     <article class="sign el-air" id="libra">
       <header><div><h3>天秤座</h3><span class="dates">9/23〜10/23</span></div><span class="glyph">♎</span></header>
-      <div class="stars">★★★★☆</div>
-      <p class="overall">5位 ― 双子座の月と風の星座同士で調和しやすい配置です。対話や調整役が合いやすく、人とのやり取りからヒントが得られやすい日になりそうです。</p>
+      <div class="stars">★★★☆☆</div>
+      <p class="overall">8位 ― 蟹座の満月は、天秤座にとっては対人面のバランスを眺め直す節目と読めます。対話や調整役が合いやすく、人とのやり取りからヒントが得られやすい日になりそうです。</p>
       <div class="mini"><span><b>恋愛</b>　聞き役に回ると好印象につながりやすい。</span><span><b>仕事</b>　バランスを取る提案が通りやすい日。</span><span><b>金運</b>　人との食事や贈り物は予算内で。</span></div>
       <div class="lucky"><span>ラッキーアイテム：ハーブティー</span><span>ラッキーカラー：ラベンダー</span></div>
     </article>
 
     <article class="sign el-earth" id="taurus">
       <header><div><h3>牡牛座</h3><span class="dates">4/20〜5/20</span></div><span class="glyph">♉</span></header>
-      <div class="stars">★★★☆☆</div>
-      <p class="overall">9位 ― 太陽が地の星座・山羊座にあり、落ち着いた段取りの流れは届いています。月は双子座でペースの変化を感じやすいので、自分の心地よさを保ちながら小さく試す過ごし方が合いそうです。</p>
+      <div class="stars">★★★★☆</div>
+      <p class="overall">5位 ― 太陽は地の星座・山羊座、月は水の星座・蟹座で、落ち着いた心地よさを保ちやすい配置です。自分のペースを守りながら、小さな楽しみを用意する過ごし方が合いそうです。</p>
       <div class="mini"><span><b>恋愛</b>　ゆっくり進める方が合いやすい日。</span><span><b>仕事</b>　変更は小さな範囲から試すと安心。</span><span><b>金運</b>　心地よさへの支出は一点に絞るとよさそう。</span></div>
       <div class="lucky"><span>ラッキーアイテム：革の小物</span><span>ラッキーカラー：ベージュ</span></div>
     </article>
 
     <article class="sign el-fire" id="sagittarius">
       <header><div><h3>射手座</h3><span class="dates">11/23〜12/21</span></div><span class="glyph">♐</span></header>
-      <div class="stars">★★★★★</div>
-      <p class="overall">2位 ― 水星が射手座にあり、木星とトライン（誤差1.2°）を組む日です。太陽とも重なり、学びや発信、遠くへの計画に前向きな流れがありそうです。水星と海王星のスクエアもあるので、約束ごとは確認を挟むと安心です。</p>
+      <div class="stars">★★★★☆</div>
+      <p class="overall">3位 ― 水星が射手座にあり、木星とトライン（0.4°）という本日最もタイトな調和の角度を組みます。学びや発信、遠くへの計画に前向きな流れがありそうです。水星と海王星のスクエアもあるので、約束ごとは確認を挟むと安心です。</p>
       <div class="mini"><span><b>恋愛</b>　率直な言葉が距離を縮めやすい頃。</span><span><b>仕事</b>　提案や発表は要点を絞ると伝わりやすい日。</span><span><b>金運</b>　学びへの支出は内容を確認してから。</span></div>
       <div class="lucky"><span>ラッキーアイテム：旅のガイドブック</span><span>ラッキーカラー：ターコイズ</span></div>
     </article>
@@ -562,39 +567,39 @@ footer .footer-sns a svg{width:16px;height:16px}
     <article class="sign el-air" id="aquarius">
       <header><div><h3>水瓶座</h3><span class="dates">1/20〜2/18</span></div><span class="glyph">♒</span></header>
       <div class="stars">★★★☆☆</div>
-      <p class="overall">6位 ― 冥王星が水瓶座にあり、天王星と冥王星のトライン（誤差1.5°）が続いています。静かな集中や仕組みの見直しがはかどりやすい一方、天王星は逆行中で火星ともスクエアなので、変更は小さく試すくらいが合いそうです。</p>
+      <p class="overall">9位 ― 冥王星が水瓶座にあり、天王星・海王星と穏やかな角度が続いています。静かな集中や仕組みの見直しがはかどりやすい一方、満月の日は周囲の気持ちの波に振り回されすぎない距離感が合いそうです。</p>
       <div class="mini"><span><b>恋愛</b>　友達のような距離感が心地よさそう。</span><span><b>仕事</b>　仕組み化や整理に追い風がありそう。</span><span><b>金運</b>　固定費の見直しにヒントがありそう。</span></div>
       <div class="lucky"><span>ラッキーアイテム：ワイヤレスイヤホン</span><span>ラッキーカラー：エレクトリックブルー</span></div>
     </article>
 
     <article class="sign el-air" id="gemini">
       <header><div><h3>双子座</h3><span class="dates">5/21〜6/21</span></div><span class="glyph">♊</span></header>
-      <div class="stars">★★★★★</div>
-      <p class="overall">1位 ― 月が双子座の真ん中ほどにあり、満月前日で気持ちも情報も動きやすい日です。水星と木星のトラインの追い風も届き、会話や学び、発信に手応えを感じやすそうです。火星と天王星のスクエアもあるので、予定変更には柔軟に対応するとよさそうです。</p>
-      <div class="mini"><span><b>恋愛</b>　気になる人との会話が弾みやすい日。</span><span><b>仕事</b>　アイデアのメモと共有が追い風になりそう。</span><span><b>金運</b>　情報収集が先、衝動買いは一呼吸置いて。</span></div>
+      <div class="stars">★★☆☆☆</div>
+      <p class="overall">11位 ― 月が双子座を離れて蟹座へ移った日。天王星は双子座で逆行中で、木星とスクエアも組んでいます。情報の多さに振り回されず、広げた話はペースを落として確かめる進め方が合いそうです。</p>
+      <div class="mini"><span><b>恋愛</b>　会話は結論を急がず聞く側にも回るとよさそう。</span><span><b>仕事</b>　情報は出典を確認してから共有を。</span><span><b>金運</b>　衝動買いは一呼吸置いてから。</span></div>
       <div class="lucky"><span>ラッキーアイテム：新しいノート</span><span>ラッキーカラー：ミントグリーン</span></div>
     </article>
 
     <article class="sign el-earth" id="virgo">
       <header><div><h3>乙女座</h3><span class="dates">8/23〜9/22</span></div><span class="glyph">♍</span></header>
       <div class="stars">★★★☆☆</div>
-      <p class="overall">8位 ― 火星が乙女座にありますが、天王星とスクエア（誤差5.8°）を組んでいます。段取り通りでない変更にも柔軟に対応し、優先順位を入れ替えながら進めることが合いやすい日です。</p>
+      <p class="overall">6位 ― 火星が乙女座にあり、太陽の山羊座と地の星座同士で段取りの流れが届いています。満月で気持ちが動きやすい日なので、優先順位を入れ替えながら進めることが合いやすい日です。</p>
       <div class="mini"><span><b>恋愛</b>　細やかな気配りが伝わりやすい頃。</span><span><b>仕事</b>　優先順位の入れ替えが鍵になりそう。</span><span><b>金運</b>　小さな無駄の点検に向く日。</span></div>
       <div class="lucky"><span>ラッキーアイテム：チェックリスト</span><span>ラッキーカラー：オリーブ</span></div>
     </article>
 
     <article class="sign el-earth" id="capricorn">
       <header><div><h3>山羊座</h3><span class="dates">12/22〜1/19</span></div><span class="glyph">♑</span></header>
-      <div class="stars">★★★★☆</div>
-      <p class="overall">4位 ― 太陽が山羊座に入ったばかりで、自分の季節が始まったところです。太陽と木星のトラインで地道な積み重ねに手応えがありそうですが、太陽と海王星のスクエア（誤差0.5°）もあるため、見通しは言葉にして確かめるほど安心できそうです。</p>
+      <div class="stars">★★★★★</div>
+      <p class="overall">2位 ― 太陽が山羊座にあり、満月の軸のもう一端に立つ日。太陽と木星のトラインで、地道な積み重ねに手応えを感じやすそうです。太陽と土星・海王星のスクエアもあるため、責任の重い話は確認を挟むと安心です。</p>
       <div class="mini"><span><b>恋愛</b>　誠実な態度が伝わりやすい日。</span><span><b>仕事</b>　目標を一つに絞ると進みやすい頃。</span><span><b>金運</b>　長期目線の見直しに向く日。</span></div>
       <div class="lucky"><span>ラッキーアイテム：手帳</span><span>ラッキーカラー：チャコールグレー</span></div>
     </article>
 
     <article class="sign el-fire" id="aries">
       <header><div><h3>牡羊座</h3><span class="dates">3/21〜4/19</span></div><span class="glyph">♈</span></header>
-      <div class="stars">★★★☆☆</div>
-      <p class="overall">7位 ― 土星と海王星が牡羊座にあり、海王星は天王星・冥王星と穏やかな角度を組んでいます。直感と段取りを両立させると進みやすい日ですが、太陽と海王星のスクエアもあるので、勢いだけで決めず確認を挟むとよさそうです。</p>
+      <div class="stars">★★☆☆☆</div>
+      <p class="overall">10位 ― 土星と海王星が牡羊座にあり、太陽がその両方とスクエアを組みます（海王星0.5°・土星5.9°）。勢いだけで決めず、見通しは言葉にして確かめるほど安心できそうです。</p>
       <div class="mini"><span><b>恋愛</b>　素直な一言が合いやすい日。</span><span><b>仕事</b>　まず一歩を小さく始めるとよさそう。</span><span><b>金運</b>　衝動はリスト化して翌日に回すと安心。</span></div>
       <div class="lucky"><span>ラッキーアイテム：赤いペン</span><span>ラッキーカラー：コーラルレッド</span></div>
     </article>
